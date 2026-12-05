@@ -15,14 +15,6 @@
 # homepage and the blog posts about them go to the blog.
 
 # Removed categories
-/games/action/ / 301
-/games/action / 301
-/games/racing/ / 301
-/games/racing / 301
-/games/shooter/ / 301
-/games/shooter / 301
-/games/puzzle/ / 301
-/games/puzzle / 301
 /games/idle/ / 301
 /games/idle / 301
 /games/cooking/ / 301
@@ -31,8 +23,6 @@
 /games/multiplayer / 301
 /games/horror/ / 301
 /games/horror / 301
-/games/strategy/ / 301
-/games/strategy / 301
 /games/platformer/ / 301
 /games/platformer / 301
 /games/rhythm/ / 301
