@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Recoil</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/ui/coin.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="game.js">
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <div id="ui">
+    <section id="menu" class="scr">
+      <div class="top">
+        <div class="stat"><img src="assets/ui/dart.webp" alt=""><b id="mAmmo">x3</b></div>
+        <div class="stat cup"><img src="assets/ui/cup.webp" alt="Best"><b id="mBest">0m</b></div>
+        <div class="right"><div class="pill coins" id="coinPill"><img src="assets/ui/coin.webp" alt="Coins"><b id="mCoins">0</b><button id="gift" aria-label="Free coins"><i></i></button></div><button class="rnd" id="bSet" data-i="gear" aria-label="Settings"></button></div>
+      </div>
+      <img id="logo" src="assets/ui/logo.webp" alt="Recoil">
+      <div id="shop"><h2>Buy a <b>POWER-UP</b> to upgrade your blaster</h2><div id="cards"></div></div>
+      <button class="big" id="bFire"><span>TAP TO FIRE!</span></button>
+      <button id="bArm" aria-label="Armoury"><svg viewBox="0 0 200 200"><defs><path id="arc" d="M 42 104 A 58 58 0 0 1 158 104"/></defs><text><textPath href="#arc" startOffset="50%" text-anchor="middle">ARMOURY</textPath></text></svg><span class="g g1"></span><span class="g g2"></span><em id="armNew"></em></button>
+      <button id="bMore" aria-label="More games"><span>MORE<br>GAMES</span><i></i></button>
+    </section>
+    <section id="hud" class="scr">
+      <div class="top">
+        <div class="stat" id="hAmmoBox"><img src="assets/ui/dart.webp" alt=""><b id="hAmmo">x3</b></div>
+        <div class="prog"><div class="pct" id="hPct">0%</div><div class="bar"><i id="hFill"></i></div><div class="next" id="hNext"></div></div>
+        <div class="right"><div class="pill dist"><img src="assets/ui/flag.webp" alt="Distance"><b id="hDist">0m</b></div><button class="rnd sm" id="bPause" data-i="pause" aria-label="Pause"></button></div>
+      </div>
+      <div id="stageName"></div><div id="hint">TAP, CLICK OR PRESS SPACE</div>
+    </section>
+    <section id="results" class="scr">
+      <div class="panel res"><h2 id="rTitle">YOU REACHED</h2><div class="pill"><img src="assets/ui/flag.webp" alt=""><b id="rDist">0m</b></div><div id="rArrow"></div><div class="pill" id="rCoinPill"><img src="assets/ui/coin.webp" alt=""><b id="rCoins">0</b></div>
+        <button class="big green" id="bX2"><span id="x2Txt">COLLECT X2</span></button><button class="big" id="bCol"><span>COLLECT</span></button></div>
+    </section>
+    <section id="armoury" class="scr">
+      <h1><span class="g g1"></span><b>ARMOURY</b><span class="g g2"></span></h1><button class="rnd" id="bSet2" data-i="gear" aria-label="Settings"></button>
+      <div id="grid"></div><button class="rnd" id="bBack" data-i="back" aria-label="Back"></button>
+    </section>
+    <section id="detail" class="scr pop"><div class="panel det"><button class="rnd sm x" id="dX" data-i="cross" aria-label="Close"></button><h2 id="dName"></h2><h3 id="dRar"></h3><div id="dGun"><div class="rays"></div></div><div id="dBon"></div><div id="dLock"></div><div class="row"><button class="big" id="dLater"><span>LATER</span></button><button class="big green" id="dEq"><span>EQUIP</span></button></div></div></section>
+    <section id="pause" class="scr pop"><div class="panel set"><h2>PAUSED</h2><div class="row"><button class="big" id="pQuit"><span>END RUN</span></button><button class="big green" id="pGo"><span>RESUME</span></button></div></div></section>
+    <section id="settings" class="scr pop"><div class="panel set"><button class="rnd sm x" id="sX" data-i="cross" aria-label="Close"></button><h2>SETTINGS</h2>
+      <div class="opt"><i data-i="sound"></i><span>SOUND</span><button class="rnd sm" id="sOn" data-i="check" aria-label="Sound on"></button><button class="rnd sm" id="sOff" data-i="cross" aria-label="Sound off"></button></div>
+      <div class="opt"><i data-i="music"></i><span>MUSIC</span><button class="rnd sm" id="mOn" data-i="check" aria-label="Music on"></button><button class="rnd sm" id="mOff" data-i="cross" aria-label="Music off"></button></div>
+      <div class="row"><button class="big" id="sFull"><span>FULL SCREEN</span></button><button class="big red" id="sReset"><span>RESET</span></button></div></div></section>
+  </div>
+  <div id="toast"></div><div id="fade"></div>
+  <div id="loading"><img src="assets/ui/logo.webp" alt="Recoil"><div class="lb"><i id="lBar"></i></div></div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

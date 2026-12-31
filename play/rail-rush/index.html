@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Rail Rush</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="game.js">
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <div id="fxv"></div><div id="flash"></div>
+
+  <section id="loading" class="scr on"><div class="logo"><b>Rail</b><i>Rush</i></div><div class="bar"><span id="loadBar"></span></div><p id="loadTxt">Loading</p></section>
+
+  <section id="home" class="scr">
+    <div class="tl"><button class="sq" id="bSet" aria-label="Settings"><em class="i gear"></em></button><button class="sq pic" id="bBoards" aria-label="Hoverboards"><img data-t="board_plank" alt=""><small id="hBoards">0</small></button></div>
+    <div class="tr"><div class="purse"><span class="coinv"><img data-t="coin" alt=""><b class="vCoins">0</b></span><span><img data-t="key" alt=""><b class="vKeys">0</b></span></div><button class="sq" id="bSnd" aria-label="Sound"><em class="i sound"></em></button></div>
+    <div class="logo"><b>Rail</b><i>Rush</i></div>
+    <button id="tapRun"><span>Tap to run</span></button>
+    <nav class="dock">
+      <button id="bTop" class="big c1"><img data-t="i_top" alt=""><span>Top runs</span></button>
+      <button id="bMe" class="big c2"><img data-t="i_crew" alt=""><span>My crew</span><u id="meDot"></u></button>
+      <button id="bShop" class="big c3"><img data-t="i_shop" alt=""><span>Shop</span></button>
+      <button id="bMis" class="big c4"><img data-t="i_mission" alt=""><span>Missions</span><u id="misDot"></u></button>
+    </nav>
+  </section>
+
+  <section id="hud" class="scr">
+    <button class="sq" id="bPause" aria-label="Pause"><em class="i pause"></em></button>
+    <div class="score"><span id="hMult">x1</span><b id="hScore">000000</b></div>
+    <div class="coins"><b id="hCoins">0</b><img data-t="coin" alt=""></div>
+    <div id="bars"></div>
+    <div id="boosts"><button id="useHead"><img data-t="headstart" alt=""><small></small></button><button id="useBoost"><img data-t="booster" alt=""><small></small></button></div>
+    <button id="useBoard" aria-label="Hoverboard"><img data-t="board_plank" alt=""><small></small></button>
+    <div id="prompt"><em id="arrow"></em><span></span></div>
+    <div id="word"></div>
+    <div id="pop"></div>
+  </section>
+
+  <section id="save" class="scr dim"><div class="ticket sm"><h2>Save me!</h2><svg id="ring" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18"/><circle cx="22" cy="22" r="18" id="ringF"/></svg><div class="purse in"><span><img data-t="key" alt=""><b class="vKeys">0</b></span><span><img data-t="coin" alt=""><b class="vCoins">0</b></span></div><button id="saveKey" class="btn blue"><b></b><img data-t="key" alt=""></button><button id="saveCoin" class="btn green"><b></b><img data-t="coin" alt=""></button><button id="saveNo" class="link">No thanks</button></div></section>
+
+  <section id="best" class="scr"><h1>New best!</h1><b id="bestV">0</b><p>Tap or press Space to carry on</p></section>
+
+  <section id="panel" class="scr dim"><div class="ticket"><button class="x" id="pX" aria-label="Close"><em class="i cross"></em></button><header><h2 id="pTitle"></h2><div class="purse in"><span><img data-t="key" alt=""><b class="vKeys">0</b></span><span><img data-t="coin" alt=""><b class="vCoins">0</b></span></div></header><div id="pBody"></div></div><nav id="tabs"></nav></section>
+
+  <section id="box" class="scr"><div id="boxTxt"><h1></h1><p></p></div></section>
+  <div id="toast"></div>
+  <div id="count"></div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Header Heroes</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/ui/icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="game.js">
+</head>
+<body>
+<div id="app">
+  <div id="far"></div>
+  <canvas id="c"></canvas>
+  <div id="ui">
+    <section id="loading" class="screen show"><img class="llogo" src="assets/ui/logo.webp" alt="Header Heroes"><div class="lbar"><i id="lfill"></i></div><p class="cap">Warming up</p></section>
+
+    <section id="title" class="screen">
+      <img class="logo" src="assets/ui/logo.webp" alt="Header Heroes">
+      <div class="hero h4"><img data-head="frost" alt=""></div><div class="hero h1"><img data-head="rookie" alt=""></div><img class="tball" src="assets/item/ball_big.webp" alt="">
+      <div class="corner"><div class="pts"><img src="assets/ui/coin.webp" alt="Points"><b class="points">0</b></div><button class="sq" data-go="shop" aria-label="Shop"><i class="ic" data-i="bag"></i></button><button class="sq" data-go="settings" aria-label="Options"><i class="ic" data-i="gear"></i></button><button class="sq" data-go="help" aria-label="How to play"><i class="ic" data-i="help"></i></button></div>
+      <nav class="modes">
+        <button class="mode main" data-mode="arcade"><i class="ic" data-i="gamepad"></i><i class="ic go" data-i="up-right"></i><b>Arcade</b><small id="mArcade"></small></button>
+        <button class="mode gold" data-mode="tour"><i class="ic" data-i="trophy"></i><i class="ic go" data-i="up-right"></i><b>Tournament</b><small id="mTour"></small></button>
+        <button class="mode violet" data-mode="surv"><i class="ic" data-i="skull"></i><i class="ic go" data-i="up-right"></i><b>Survival</b><small id="mSurv"></small></button>
+        <button class="mode blue" data-mode="two"><i class="ic" data-i="users"></i><i class="ic go" data-i="up-right"></i><b>2 Players</b><small>One keyboard</small></button>
+      </nav>
+    </section>
+
+    <section id="select" class="screen shade">
+      <header><button class="sq" data-act="back" aria-label="Back"><i class="ic" data-i="back"></i></button><h1 id="sTitle">Choose your hero</h1><div class="pts"><img src="assets/ui/coin.webp" alt="Points"><b class="points">0</b></div></header>
+      <div class="side left" id="sideL"><div class="cap who" id="whoL">You</div><button class="arw l" data-step="-1" data-side="0" aria-label="Previous hero"><i class="ic" data-i="left"></i></button><button class="arw r" data-step="1" data-side="0" aria-label="Next hero"><i class="ic" data-i="right"></i></button><div class="por" id="porL"></div><div class="nm" id="nmL"></div><div class="pn" id="tagL"></div><div class="pd" id="pwL"></div></div>
+      <div class="mid"><h2 id="sHead"></h2><div class="cap" id="sProg"></div><div class="stats" id="sStats"></div>
+        <div class="gsel"><button class="arw" data-ground="-1" aria-label="Previous arena"><i class="ic" data-i="left"></i></button><div class="gpic"><img id="gPic" alt=""><span id="gName"></span></div><button class="arw" data-ground="1" aria-label="Next arena"><i class="ic" data-i="right"></i></button></div></div>
+      <div class="side right" id="sideR"><div class="cap who" id="whoR">Computer</div><button class="arw l" data-step="-1" data-side="1" aria-label="Previous hero"><i class="ic" data-i="left"></i></button><button class="arw r" data-step="1" data-side="1" aria-label="Next hero"><i class="ic" data-i="right"></i></button><div class="por flip" id="porR"></div><div class="nm" id="nmR"></div><div class="pn" id="tagR"></div><div class="pd" id="pwR"></div></div>
+      <footer><div class="strip" id="strip"></div><button class="btn yellow" id="btnGo"></button></footer>
+    </section>
+
+    <section id="versus" class="screen"><div class="cap vinfo" id="vInfo"></div><div class="slash"></div>
+      <div class="half a" id="vA"><div class="vh"><img id="vImgA" alt=""></div><div class="vn" id="vNameA"></div><div class="vp" id="vPowA"></div></div><div class="bigvs">VS</div><div class="half b" id="vB"><div class="vh"><img id="vImgB" alt=""></div><div class="vn" id="vNameB"></div><div class="vp" id="vPowB"></div></div><div class="cap vground" id="vGround"></div></section>
+
+    <section id="bracket" class="screen shade"><header><button class="sq" data-act="home" aria-label="Back"><i class="ic" data-i="back"></i></button><h1>Tournament</h1><div class="pts"><img src="assets/ui/coin.webp" alt="Points"><b class="points">0</b></div></header><div class="board" id="board"></div><footer><p id="bNote"></p><button class="btn" id="btnNewCup">Start again</button><button class="btn yellow" id="btnKick">Kick off<i class="ic" data-i="play"></i></button></footer></section>
+
+    <section id="hud" class="screen"><button class="sq pausebtn" data-act="pause" aria-label="Pause"><i class="ic" data-i="pause"></i></button>
+      <div id="touch"><div class="tg left"><button data-k="left" aria-label="Left"><i class="ic" data-i="arr-l"></i></button><button data-k="right" aria-label="Right"><i class="ic" data-i="arr-r"></i></button></div><div class="tg right"><button data-k="power" class="pow" id="tPow"><i class="ic" data-i="power"></i>Power</button><button data-k="kick" class="kic"><i class="ic" data-i="foot"></i>Kick</button><button data-k="jump" class="jum"><i class="ic" data-i="up"></i>Jump</button></div></div>
+      <div id="keys"></div><div id="tip"></div>
+    </section>
+
+    <section id="result" class="screen shade"><h1 id="rTitle"></h1><p class="cap" id="rSub"></p>
+      <div class="rs" id="rA"><img id="rImgA" alt=""></div><div class="rs flip" id="rB"><img id="rImgB" alt=""></div>
+      <div class="card rmid"><div class="rscore"><b id="rSa">0</b><i>-</i><b id="rSb">0</b></div><div class="rnames"><span id="rNa"></span><span id="rNb"></span></div><div class="rstats" id="rStats"></div>
+        <div class="rew" id="rRew"><span>Reward</span><img src="assets/ui/coin.webp" alt=""><b id="rPts">0</b><span>Total points</span><img src="assets/ui/coin.webp" alt=""><b id="rTot">0</b></div></div>
+      <footer><button class="btn" id="btnRHome"><i class="ic" data-i="home"></i>Menu</button><button class="btn" id="btnRShop"><i class="ic" data-i="bag"></i>Shop</button><button class="btn yellow" id="btnNext"></button></footer></section>
+
+    <section id="shop" class="screen shade"><header><button class="sq" data-act="back" aria-label="Back"><i class="ic" data-i="back"></i></button><h1>Shop</h1><div class="pts"><img src="assets/ui/coin.webp" alt="Points"><b class="points">0</b></div></header><div class="tabs"><button id="tabUp" class="tab on">Upgrades</button><button id="tabHe" class="tab">Heroes</button></div><div class="sbody" id="shopBody"></div></section>
+
+    <div class="wrap" id="pause"><div class="panel slimp"><h3>Paused</h3><button class="btn yellow" data-act="resume">Resume<i class="ic" data-i="play"></i></button><button class="btn" data-act="restart"><i class="ic" data-i="reset"></i>Restart match</button><button class="btn" data-go="help"><i class="ic" data-i="help"></i>How to play</button><button class="btn" data-go="settings"><i class="ic" data-i="gear"></i>Options</button><button class="link" data-act="quit"><i class="ic" data-i="exit"></i>Leave match</button></div></div>
+    <div class="wrap" id="settings"><div class="panel"><button class="x" data-close aria-label="Close"><i class="ic" data-i="cross"></i></button><h3>Options</h3><label class="opt"><i class="ic" data-i="sound"></i>Sound effects<input type="checkbox" data-set="sound"></label><label class="opt"><i class="ic" data-i="music"></i>Music<input type="checkbox" data-set="music"></label><label class="opt"><i class="ic" data-i="shake"></i>Camera shake<input type="checkbox" data-set="shake"></label><label class="opt"><i class="ic" data-i="screen"></i>Graphics<span class="drop"><select data-set="light"><option value="auto">Auto</option><option value="full">Full</option><option value="light">Light</option></select><i class="ic" data-i="down"></i></span></label><label class="opt"><i class="ic" data-i="hand"></i>Touch buttons<span class="drop"><select data-set="touch"><option value="auto">Auto</option><option value="on">On</option><option value="off">Off</option></select><i class="ic" data-i="down"></i></span></label><div class="row2"><button class="btn lite" id="btnFull"><i class="ic" data-i="full"></i>Full screen</button><button class="btn lite" data-go="credits"><i class="ic" data-i="info"></i>Credits</button></div><button class="link" id="btnReset"><i class="ic" data-i="bin"></i>Reset progress</button></div></div>
+    <div class="wrap" id="help"><div class="panel wide"><button class="x" data-close aria-label="Close"><i class="ic" data-i="cross"></i></button><h3>How to play</h3>
+      <div class="hcols"><div><h4>1 player</h4><p><kbd>&larr;</kbd><kbd>&rarr;</kbd> or <kbd>A</kbd><kbd>D</kbd> Move</p><p><kbd>&uarr;</kbd> or <kbd>W</kbd> Jump</p><p><kbd>Z</kbd> or <kbd>Space</kbd> Kick</p><p><kbd>X</kbd> or <kbd>Shift</kbd> Power shot</p><p>Tap a direction twice to dash.</p><p><kbd>Esc</kbd> Pause</p></div>
+      <div><h4>2 players</h4><p class="bl">Player 1</p><p><kbd>A</kbd><kbd>D</kbd> Move <kbd>W</kbd> Jump</p><p><kbd>S</kbd> Kick <kbd>Q</kbd> Power shot</p><p class="rd">Player 2</p><p><kbd>&larr;</kbd><kbd>&rarr;</kbd> Move <kbd>&uarr;</kbd> Jump</p><p><kbd>&darr;</kbd> Kick <kbd>L</kbd> Power shot</p></div>
+      <div><h4>Power shots</h4><p>When your bar is full, press power near the ball.</p><p><b class="bl">Counter</b> Kick just as a power shot reaches you to send it back.</p><p><b class="gd">Block</b> Jump into it with your head. Rolling and giant shots can only be kicked.</p><p>Level after 60 seconds? The next goal wins.</p></div></div><button class="btn yellow" data-close>Got it</button></div></div>
+    <div class="wrap" id="credits"><div class="panel"><button class="x" data-close aria-label="Close"><i class="ic" data-i="cross"></i></button><h3>Credits</h3><dl><dt>Logo, heroes, stadium and screen designs</dt><dd>Bilal</dd><dt>Effects</dt><dd>Kenney, Quaternius and KSGameAssets (CC0)</dd><dt>Sounds</dt><dd>freesound.org and OpenGameArt artists, Kenney (CC0)</dd><dt>Music</dt><dd>Fever Stadium, Beach Sports Theme and Funky Victory Loop, from OpenGameArt (CC0)</dd><dt>Icons</dt><dd>Lucide (ISC licence)</dd><dt>Fonts</dt><dd>Barlow Condensed and Inter (Open Font Licence)</dd></dl></div></div>
+    <div class="wrap" id="unlock"><div class="panel uk"><div class="glow"></div><p class="cap" id="uTitle">New hero</p><img id="uImg" alt=""><div class="nm" id="uName"></div><div class="pn" id="uPow"></div><p class="pd" id="uText"></p><button class="btn yellow" id="btnUnlock">Brilliant!</button></div></div>
+    <div class="wrap" id="ask"><div class="panel slimp"><h3 id="askT"></h3><p id="askP"></p><div class="row2"><button class="btn lite" data-close>No</button><button class="btn yellow" id="askYes">Yes</button></div></div></div>
+    <div id="toast"></div>
+  </div>
+  <div id="turn"><div class="phone"></div><p>Turn your phone sideways to play</p></div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

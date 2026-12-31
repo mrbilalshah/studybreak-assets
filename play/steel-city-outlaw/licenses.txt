@@ -1,0 +1,391 @@
+Steel City Outlaw is made by Classroom Connect and uses the free and open-source work below.
+CC0 work needs no credit; it is listed here with thanks to the people who made it.
+
+| Source | Link | Licence | Files |
+| 25 Sounds from Avalanche Minigame | https://opengameart.org/content/25-sounds-from-avalanche-minigame | CC0 | sounds/swish.mp3 |
+| Anton | https://fonts.google.com/specimen/Anton | SIL OFL 1.1 | fonts/anton-latin-400-normal.woff2 |
+| Barlow Condensed Bold Italic | https://fonts.google.com/specimen/Barlow+Condensed | SIL OFL 1.1 | fonts/barlow-condensed-latin-700-italic.woff2 |
+| Barlow Condensed ExtraBold Italic | https://fonts.google.com/specimen/Barlow+Condensed | SIL OFL 1.1 | fonts/barlow-condensed-latin-800-italic.woff2 |
+| Bicycle Sounds | https://opengameart.org/content/bicycle-sounds | CC0 | sounds/horn.mp3 |
+| Chasersgaming, Spy Loop | https://opengameart.org/content/spy-loop | CC0 | music/m_menu.mp3 |
+| Flatcap | https://opengameart.org/content/flatcap | CC0 | data/rigs.bin |
+| Freesound 187676: qubodup, Driving Tank Engine | https://freesound.org/s/187676/ | CC0 | sounds/l_city.mp3, sounds/l_tank.mp3 |
+| Freesound 187678: qubodup, Helicopter Loop | https://freesound.org/s/187678/ | CC0 | sounds/l_heli.mp3 |
+| Freesound 402816: jacksonacademyashmore, Jetpack Loop | https://freesound.org/s/402816/ | CC0 | sounds/l_jet.mp3 |
+| Freesound 522332: cyoung510, cardoor-slam | https://freesound.org/s/522332/ | CC0 | sounds/cardoor.mp3 |
+| Freesound 563138: Nox_Sound, Flame Thrower Loop | https://freesound.org/s/563138/ | CC0 | sounds/l_flame.mp3 |
+| Freesound 584168: clubmydia, old cash register | https://freesound.org/s/584168/ | CC0 | sounds/buy.mp3 |
+| Freesound 686447: donblaxter, Squeaky Toy | https://freesound.org/s/686447/ | CC0 | sounds/bonk.mp3, sounds/rocket.mp3 |
+| Freesound 707648: Sadiquecat, Electric bug racket buzz | https://freesound.org/s/707648/ | CC0 | sounds/minigun.mp3, sounds/zap.mp3 |
+| Freesound 76806: audible-edge, handbrake turn 03 | https://freesound.org/s/76806/ | CC0 | sounds/l_skid.mp3 |
+| Freesound 800708: ThePeasantJoe, SS2000 wail | https://freesound.org/s/800708/ | CC0 | sounds/l_siren.mp3 |
+| Freesound 819893: chungus43A, European Police siren 2 | https://freesound.org/s/819893/ | CC0 | sounds/gift.mp3, sounds/wanted.mp3 |
+| Hats, clothing and props by tehbucket | https://opengameart.org/content/hats-clothing-props | CC0 | data/rigs.bin, data/rigslo.bin, icons/s_artist.webp, icons/s_builder.webp, icons/s_classic.webp, icons/s_dj.webp, icons/s_farmer.webp, icons/s_gold.webp, icons/s_prof.webp, icons/s_toff.webp |
+| Inter Bold | https://fonts.google.com/specimen/Inter | SIL OFL 1.1 | fonts/inter-latin-700-normal.woff2 |
+| Inter SemiBold | https://fonts.google.com/specimen/Inter | SIL OFL 1.1 | fonts/inter-latin-600-normal.woff2 |
+| Joth, Funked Up | https://opengameart.org/content/funked-up | CC0 | music/m_city.mp3 |
+| KayKit City Builder Bits | https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 | CC0 | data/kit.bin |
+| Kenney Blaster Kit 2.1 | https://opengameart.org/content/blaster-kit | CC0 | data/kit.bin, data/rigs.bin, data/rigslo.bin, icons/i_clip.webp, icons/w_foam.webp, icons/w_gravity.webp, icons/w_grenade.webp, icons/w_ice.webp, icons/w_laser.webp, icons/w_launcher.webp, icons/w_minigun.webp, icons/w_pistol.webp, icons/w_plasma.webp, icons/w_rocket.webp, icons/w_shotgun.webp, icons/w_shrink.webp, icons/w_sniper.webp, icons/w_tnt.webp, icons/w_zapper.webp |
+| Kenney Car Kit 3.1 | https://opengameart.org/content/car-kit | CC0 | data/kit.bin, data/kitlo.bin, icons/c_baron.webp, icons/c_blaze.webp, icons/c_bullet.webp, icons/c_cabbie.webp, icons/c_duke.webp, icons/c_nova.webp, icons/c_stomper.webp, icons/c_zip.webp, icons/u_van.webp |
+| Kenney City Kit Commercial | https://opengameart.org/content/city-kit-commercial | CC0 | data/kit.bin, data/kitlo.bin |
+| Kenney City Kit Industrial | https://opengameart.org/content/city-kit-industrial | CC0 | data/kit.bin, data/kitlo.bin |
+| Kenney City Kit Roads | https://opengameart.org/content/city-kit-roads | CC0 | data/kit.bin, data/kitlo.bin, icons/i_cone.webp |
+| Kenney City Kit Suburban | https://opengameart.org/content/city-kit-suburban | CC0 | data/kit.bin, data/kitlo.bin |
+| Kenney Cube Pets | https://opengameart.org/content/cube-pets | CC0 | data/kit.bin, icons/p_bunny.webp, icons/p_cat.webp, icons/p_chick.webp, icons/p_dog.webp, icons/p_elephant.webp, icons/p_giraffe.webp, icons/p_lion.webp, icons/p_monkey.webp, icons/p_parrot.webp, icons/p_pig.webp, icons/p_tiger.webp |
+| Kenney Digital Audio | https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc | CC0 | sounds/shrink.mp3 |
+| Kenney Factory Kit | https://opengameart.org/content/factory-kit | CC0 | data/kit.bin |
+| Kenney Fantasy Town Kit | https://opengameart.org/content/fantasy-town-kit | CC0 | data/kit.bin |
+| Kenney Furniture Kit | https://opengameart.org/content/furniture-kit | CC0 | data/kit.bin |
+| Kenney Holiday Kit | https://opengameart.org/content/holiday-kit | CC0 | data/kit.bin, icons/i_gift.webp |
+| Kenney Interface Sounds | https://opengameart.org/content/interface-sounds | CC0 | sounds/click.mp3, sounds/close.mp3, sounds/empty.mp3, sounds/equip.mp3, sounds/gem.mp3, sounds/nope.mp3, sounds/open.mp3, sounds/tick.mp3 |
+| Kenney Mini Arcade | https://opengameart.org/content/mini-arcade | CC0 | data/kit.bin |
+| Kenney Mini Shop | https://opengameart.org/content/mini-shop | CC0 | data/kit.bin |
+| Kenney Music Jingles | https://opengameart.org/content/85-short-music-jingles | CC0 | sounds/clear.mp3, sounds/down.mp3, sounds/egg.mp3, sounds/gold.mp3, sounds/hatch.mp3, sounds/heist.mp3, sounds/rank.mp3, sounds/start.mp3 |
+| Kenney Nature Kit | https://opengameart.org/content/nature-kit | CC0 | data/kit.bin |
+| Kenney Particle Pack | https://opengameart.org/content/particle-pack-80-sprites | CC0 | tex/fx.png |
+| Kenney Platformer Kit | https://opengameart.org/content/platformer-kit | CC0 | data/kit.bin, icons/i_coin.webp, icons/i_gem.webp, icons/i_heart.webp |
+| Kenney RPG Audio | https://opengameart.org/content/50-rpg-sound-effects | CC0 | sounds/cash1.mp3, sounds/cash2.mp3, sounds/step1.mp3, sounds/step2.mp3, sounds/step3.mp3, sounds/step4.mp3 |
+| Kenney Sci-Fi Sounds | https://opengameart.org/content/sci-fi-sounds | CC0 | sounds/boom1.mp3, sounds/boom3.mp3, sounds/flame.mp3, sounds/grav.mp3, sounds/hit1.mp3, sounds/hit2.mp3, sounds/hit3.mp3, sounds/hurt1.mp3, sounds/hurt2.mp3, sounds/ice.mp3, sounds/l_laser.mp3, sounds/laser.mp3, sounds/plasma.mp3 |
+| Kenney Survival Kit | https://opengameart.org/content/survival-kit | CC0 | data/kit.bin, data/rigs.bin, icons/w_hammer.webp |
+| Kenney Tower Defense Kit | https://opengameart.org/content/tower-defense-kit | CC0 | data/kit.bin |
+| Kenney Watercraft Kit | https://opengameart.org/content/watercraft-kit | CC0 | data/kit.bin |
+| Lowpoly Jetpack | https://opengameart.org/content/lowpoly-jetpack | CC0 | data/kit.bin, data/rigs.bin, icons/w_jetpack.webp |
+| Lucide icons | https://lucide.dev | ISC | js/icons.js |
+| N64 Style Tank Models and Textures | https://opengameart.org/content/n64-style-tank-models-and-textures | CC0 | data/rigs.bin, data/units.jpg, icons/u_heli.webp, icons/u_tank.webp |
+| Own work, drawn in code | - | Own work | data/rigs.bin, icons/i_cash.webp, icons/i_egg.webp, icons/w_fists.webp, icons/w_rifle.webp, js/ |
+| Own work, drawn in code (tools/art/hero.py) | - | Own work | data/rigs.bin |
+| Poly Haven asphalt_04 | https://polyhaven.com/a/asphalt_04 | CC0 | tex/ground.jpg |
+| Poly Haven coast_sand_01 | https://polyhaven.com/a/coast_sand_01 | CC0 | tex/ground.jpg |
+| Poly Haven concrete_floor_02 | https://polyhaven.com/a/concrete_floor_02 | CC0 | tex/ground.jpg |
+| Poly Haven concrete_pavement | https://polyhaven.com/a/concrete_pavement | CC0 | tex/ground.jpg |
+| Poly Haven kloofendal_48d_partly_cloudy_puresky | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky | CC0 | tex/sky.jpg |
+| Poly Haven laminate_floor_02 | https://polyhaven.com/a/laminate_floor_02 | CC0 | tex/ground.jpg |
+| Poly Haven leafy_grass | https://polyhaven.com/a/leafy_grass | CC0 | tex/ground.jpg |
+| Poly Haven marble_01 | https://polyhaven.com/a/marble_01 | CC0 | tex/ground.jpg |
+| Poly Haven pavement_03 | https://polyhaven.com/a/pavement_03 | CC0 | tex/ground.jpg |
+| Quaternius Animated LowPoly Robot | https://opengameart.org/content/animated-lowpoly-robot | CC0 | data/rigs.bin, data/rigslo.bin, icons/s_artist.webp, icons/s_builder.webp, icons/s_classic.webp, icons/s_dj.webp, icons/s_farmer.webp, icons/s_gold.webp, icons/s_prof.webp, icons/s_toff.webp, icons/u_army.webp, icons/u_cop.webp, icons/u_mech.webp, icons/u_swat.webp, icons/w_guard.webp, icons/w_horde.webp |
+| Quaternius Animated Mech Pack | https://opengameart.org/content/animated-mech-pack | CC0 | data/rigs.bin, data/rigslo.bin, data/units.jpg, icons/s_artist.webp, icons/s_builder.webp, icons/s_classic.webp, icons/s_dj.webp, icons/s_farmer.webp, icons/s_gold.webp, icons/s_prof.webp, icons/s_toff.webp, icons/u_army.webp, icons/u_cop.webp, icons/u_mech.webp, icons/u_swat.webp, icons/w_golem.webp, icons/w_guard.webp, icons/w_horde.webp |
+| Quaternius Sci-Fi Essentials Kit | https://opengameart.org/content/sci-fi-essentials-kit | CC0 | data/kit.bin, data/rigs.bin, data/units.jpg, icons/u_drone.webp, icons/w_mine.webp, icons/w_spider.webp |
+| Quaternius Universal Animation Library | https://opengameart.org/content/universal-animation-library | CC0 | data/rigs.bin, data/rigslo.bin, icons/s_artist.webp, icons/s_builder.webp, icons/s_classic.webp, icons/s_dj.webp, icons/s_farmer.webp, icons/s_gold.webp, icons/s_prof.webp, icons/s_toff.webp, icons/u_army.webp, icons/u_cop.webp, icons/u_mech.webp, icons/u_swat.webp, icons/w_guard.webp, icons/w_horde.webp |
+| Racing car engine sound loops | https://opengameart.org/content/racing-car-engine-sound-loops | CC0 | sounds/l_engine.mp3 |
+| Sneakers | https://opengameart.org/content/sneakers | CC0 | data/kit.bin, icons/i_sneak.webp |
+| Tense Drive | https://opengameart.org/content/tense-drive | CC0 | music/m_chase.mp3 |
+| rubberduck 100 CC0 SFX | https://opengameart.org/content/100-cc0-sfx | CC0 | sounds/boing.mp3, sounds/bolt1.mp3, sounds/bolt2.mp3, sounds/boom2.mp3, sounds/crash1.mp3, sounds/crash2.mp3, sounds/crash3.mp3, sounds/door.mp3, sounds/freeze.mp3, sounds/glass.mp3, sounds/head.mp3, sounds/jump.mp3, sounds/land.mp3, sounds/pistol.mp3, sounds/pop1.mp3, sounds/pop2.mp3, sounds/pop3.mp3, sounds/punch1.mp3, sounds/punch2.mp3, sounds/reload.mp3, sounds/rifle.mp3, sounds/splash.mp3, sounds/switch.mp3, sounds/vault.mp3 |
+| rubberduck 25 CC0 bang / firework SFX | https://opengameart.org/content/25-cc0-bang-firework-sfx | CC0 | sounds/shotgun.mp3, sounds/sniper.mp3, sounds/thump.mp3 |
+| rubberduck 50 CC0 sci-fi SFX | https://opengameart.org/content/50-cc0-sci-fi-sfx | CC0 | sounds/spawn.mp3, sounds/talk1.mp3, sounds/talk2.mp3, sounds/talk3.mp3 |
+| three.js authors | https://threejs.org | MIT | vendor/three.module.min.js |
+
+=== anton ===
+
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+=== barlow-condensed ===
+
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+=== inter ===
+
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+=== three.js ===
+
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

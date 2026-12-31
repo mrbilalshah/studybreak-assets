@@ -1,0 +1,318 @@
+Calm Box is made by Classroom Connect and uses the free and open-source work below.
+CC0 work needs no credit; it is listed here with thanks to the people who made it.
+
+- All toys, icons and backdrops were modelled and rendered for this game in Blender (scripts in `tools/art`).
+- Poly Haven (CC0): light `studio_small_08`; textures `marble_rock_01`, `oak_veneer_03`, `rock_face`, `rock_ground`, `rough_linen`, `walnut_veneer`, `white_oak_veneer`. https://polyhaven.com/license
+- Kenney (CC0): Holiday, Castle, Nature, Food, Cube Pets, Survival, Fantasy Town, City Commercial and Pirate kits, used in the snow globes and scratch pictures. https://kenney.nl
+| Recording | Number | Used for |
+| magnets clicking together.wav | 176918 | tapmetal |
+| Jelly Wobbling on Plate 2.wav | 181918 | wob |
+| domino stone on the table.WAV | 197867 | dominoset |
+| sand pour on metal FF679.aif | 199363 | l_rake, l_sand, l_sandk |
+| Bubble wrap | 214675 | pop, wrap |
+| Rain on the windows | 320473 | r_rain |
+| Popping Bubble Wrap | 323684 | wrap |
+| sandfall5.wav | 326304 | l_wind, open, whoosh |
+| Domino pieces hit | 329098 | bead, domino, dominoset |
+| Domino pieces  2 | 329100 | domino, peg |
+| Glas H5.wav | 339657 | chmd, chme, glasstap |
+| Bubblewrap_pop_plastic.wav | 344698 | wrap |
+| Analog Stopwatch Winding | 353108 | beartick |
+| toy ratchet.wav | 376195 | ratchet |
+| Spaghetti Jello Combo swish.wav | 388029 | l_stir |
+| Jello loop.wav | 390385 | jland |
+| water pour.wav | 391126 | l_pour |
+| simple relaxing guitar loop | 395037 | m_b |
+| wind chimes - single 04.wav | 398496 | chma |
+| Fidget spinner1 | 400685 | l_spin |
+| Tape Deck Buttons and Switches | 403247 | button, buttonup |
+| Light Switch - Plastic - Turning On and Off | 413851 | rocker |
+| Toy Glockenspiel | 420501 | bar |
+| Kalimba A4.wav | 441135 | kal |
+| light switch plastic on off button push clicks.flac | 455795 | toggle |
+| Peeble_On_Peeble.wav | 475287 | stone |
+| plastic tape | 476835 | foiloff |
+| R22-41-Whittle Wood with Knife.wav | 481889 | cube, scoring |
+| 10_Cat, rake.wav | 496274 | l_rake, sandtap, stoneset |
+| Rotating fidget spinner on wooden table v2 | 500317 | brush, l_brake |
+| Kalimba C2 | 536550 | kal |
+| Ambiance_Stream_Calm_Loop_Stereo.wav | 548373 | r_stream |
+| bottle-glugs.wav | 553954 | plop |
+| Jello Squish | 559768 | l_goo |
+| marble roll.wav | 564052 | l_roll |
+| squishing gel between hands | 575333 | slice, squish |
+| bamboo wind chimes.wav | 587294 | chmb |
+| gamepad controller buttons triggers bumpers joysticks.wav | 611108 | stick |
+| Modern light switch | 613150 | rocker |
+| Marbles_Hitting each other.wav | 628997 | mhit |
+| Peeling a Carrot | 634142 | l_shave |
+| Ambiance_Nature_Night_Cricket_Calm_Loop_Stereo.wav | 637083 | r_night |
+| Mechanical Keyboard Typing Cherry Blue Switches | 638035 | click, keyup, thock |
+| Small_Wooden_Box_Friction.wav | 640599 | l_slide |
+| Cellotape Peeling Perc 01.mp3 | 642316 | foiloff |
+| Single Key Presses on Mechanical Keyboard | 660387 | click, keyup, thock |
+| Wrapper crinkle; close.wav | 660563 | l_film, sheet |
+| Chocolate Crumble and Snapping / Cutting ( Moderately thick  | 660866 | cube |
+| Newton's Cradle | 676377 | clack |
+| Kalimba Notes | 683952 | kal |
+| rocks on rocks.WAV | 703519 | stone, stoneset |
+| Marble (single) rolling on wooden floor.wav | 707545 | l_roll |
+| Touching and stirring wet food | 711416 | l_stir |
+| Hand Crank Music Box [G5 Note] | 732943 | chime, close, mb, open, unlock |
+| Sand bucket | 734302 | l_sandk, mould, sandcut, sandsquash |
+| Stone - Throwing pebbles | 734669 | stone, stonelift |
+| Wooden Wind Chimes outside | 739142 | chme |
+| coin_Scratch | 751395 | l_scratch |
+| Fidget Spinner | 757202 | flick |
+| Light Switches | 764602 | detent |
+| WOODFric_Knife Carving Wood_HvD_OwSFX | 767324 | l_shave |
+| Slime slapping | 794272 | slap |
+| Scratching a Coin on a Desk | 804992 | l_scratch |
+| Crackling Flames (loop) | 813328 | r_fire |
+| Small Buttons | 848939 | button, buttonup, tick |
+| Slime | 848946 | stretch |
+| Wood, movement, ball, wood_ball, single, wood_marble, small, | 854005 | close, mould, mwood, open, rocker, soft, tap, thock, woodtap |
+| Tubular Bell - Bb4 | 858147 | chmc |
+| Lo-Fi Piano Loop A - Escalators to nowhere Cmaj 85 BPM | 866737 | m_d |
+| Lo-Fi Piano Loop B - Relax_ 10 Amin 93 BPM | 866740 | m_c |
+| Lo-Fi Piano Loop B - Relax_ 8 Fmaj 78 BPM | 866741 | m_a |
+| Various Domino Falling | 873306 | pegpour |
+| Cartoon Pops Popping | 882266 | button, pegout, pop, tap, unpop |
+| loop_bubbles_02 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | l_swirl |
+| loop_water_02 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | l_swirl |
+| slime_01 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | squish |
+| slime_02 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | unsquish |
+| slime_03 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | squish |
+| slime_04 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | unsquish |
+| slime_05 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | squish |
+| slime_06 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | unsquish |
+| slime_07 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | squish |
+| slime_08 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | unsquish |
+| slime_09 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | l_goo, squish |
+| slime_10 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | unsquish |
+| slime_11 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | squish |
+| slime_12 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | slap |
+| slime_13 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | squish |
+| slime_14 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | slice |
+| slime_15 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | slice |
+| slime_16 (OpenGameArt, 40 CC0 water / splash / slime SFX) | - | slice |
+- Quicksand, SIL Open Font Licence 1.1 (`fonts/quicksand-OFL.txt`).
+- Baloo 2, SIL Open Font Licence 1.1 (`fonts/baloo2-OFL.txt`), only as the shape of the logo letters.
+- planck.js, MIT (`vendor/PLANCK-LICENSE.txt`).
+
+=== baloo2 ===
+
+Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+=== quicksand ===
+
+Copyright 2011 The Quicksand Project Authors (https://github.com/andrew-paglinawan/QuicksandFamily), with Reserved Font Name “Quicksand”.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+=== planck ===
+
+The MIT License
+Copyright (c) Erin Catto, Ali Shakiba
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

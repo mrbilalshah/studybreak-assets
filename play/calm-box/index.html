@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Calm Box</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/ui/favicon.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="game.js">
+</head>
+<body>
+<canvas id="bg"></canvas><canvas id="stage"></canvas>
+<p id="tip" role="status"></p>
+<nav id="hud">
+  <button id="bHome" class="sq" aria-label="Back to the shelf"></button>
+  <button id="bFav" class="sq" aria-label="Favourite"></button>
+  <button id="bReset" class="sq" aria-label="Start this toy again"></button>
+  <button id="bNext" class="sq nx" aria-label="Next toy"><img alt="" src="data:,"><i></i></button>
+</nav>
+<div id="strip" aria-label="Styles"></div>
+<div id="tools" aria-label="Tools"></div>
+<main id="shelf">
+  <header>
+    <div id="lv"><img alt="" src="assets/ui/badge.webp"><b id="lvN">1</b><div><span id="lvT">Fresh Start</span><em><i id="lvB"></i></em></div></div>
+    <img id="logo" alt="Calm Box" src="assets/ui/logo.webp">
+    <button id="bSet" class="sq" aria-label="Settings"></button>
+  </header>
+  <div id="chips"><button id="cSup"><span class="ic"></span>Surprise me</button><button id="cFav"><span class="ic"></span>Favourites</button><div id="cDay"><img id="plant" alt="" src="data:,"><span id="dayTxt"></span><span id="dayDots"></span></div></div>
+  <div id="rows"></div>
+</main>
+<div id="panel"><section role="dialog" aria-label="Settings">
+  <button id="bShut" class="sq" aria-label="Close"></button><h2>Settings</h2>
+  <label>Toy sounds<input type="checkbox" id="sSound"><i></i></label>
+  <label>Music<input type="checkbox" id="sMusic"><i></i></label>
+  <label>Vibration on phones<input type="checkbox" id="sBuzz"><i></i></label>
+  <h3>Room sound</h3><div id="rooms"><button data-r="none">None</button><button data-r="rain">Rain</button><button data-r="stream">Stream</button><button data-r="fire">Fire</button><button data-r="night">Night</button></div>
+  <button id="bWipe">Start fresh</button>
+</section></div>
+<div id="corner"><button id="bMute" class="sq" aria-label="Toy sounds on or off"></button><button id="bMusic" class="sq" aria-label="Music on or off"></button></div>
+<div id="veil"><div class="card"><img alt="" src="data:,"><svg viewBox="0 0 100 100"><rect x="3" y="3" width="94" height="94" rx="26" pathLength="100"/></svg></div></div>
+<div id="load"><img alt="Calm Box" src="assets/ui/logo.webp"><div id="bar"><b></b></div></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

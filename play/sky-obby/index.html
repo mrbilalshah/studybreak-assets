@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Sky Obby</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="game.js">
+</head>
+<body>
+<div id="view"></div>
+<div id="vig"></div>
+<div id="hud" class="off">
+  <button class="rb" id="pauseb" data-act="pause" aria-label="Pause"><i class="ic pause"></i></button>
+  <div id="bar"><div class="t"><b id="snum"></b><span id="sname"></span></div><div id="dots"></div></div>
+  <div id="stats"><span class="chip"><i class="coin"></i><b id="coins">0</b></span><span class="chip"><i class="ic clock"></i><b id="time">0:00.0</b></span></div>
+  <div id="hint"></div>
+  <button id="skipb" class="btn yellow small off" data-act="skip"></button>
+</div>
+<div id="toast"></div>
+<div id="big"></div>
+<div id="stick"><div id="knob"></div></div>
+<button id="jumpb" aria-label="Jump"><i class="ic up"></i></button>
+<div id="ui"></div>
+<div id="load"><div class="logo small"><span class="a">SKY</span><span class="b">OBBY</span></div><div class="lb"><i id="lbar"></i></div></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

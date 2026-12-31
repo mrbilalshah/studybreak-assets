@@ -1,0 +1,166 @@
+Bubble Ranger is made by Classroom Connect and uses the free and open-source work below.
+CC0 work needs no credit; it is listed here with thanks to the people who made it.
+
+| Source | Link | Licence | Files |
+| Kenney, Cube Pets | https://kenney.nl/assets/cube-pets | CC0 | assets/data/critters.bin, assets/ui/a_*.webp |
+| Kenney, Nature Kit | https://kenney.nl/assets/nature-kit | CC0 | assets/data/kit.bin |
+| Kenney, Survival Kit | https://kenney.nl/assets/survival-kit | CC0 | assets/data/kit.bin |
+| Kenney, Fantasy Town Kit | https://kenney.nl/assets/fantasy-town-kit | CC0 | assets/data/kit.bin |
+| Kenney, Holiday Kit | https://kenney.nl/assets/holiday-kit | CC0 | assets/data/kit.bin |
+| Kenney, Blaster Kit | https://kenney.nl/assets/blaster-kit | CC0 | assets/data/kit.bin, assets/ui/b_*.webp |
+| Kenney, Mini Characters | https://kenney.nl/assets/mini-characters | CC0 | assets/data/people.bin, assets/ui/p_*.webp |
+| BMacZero, Bubble Sound Effects | https://opengameart.org/content/bubble-sound-effects | CC0 | assets/sounds/blow.mp3, assets/sounds/l_fly.mp3 |
+| trezegames, Pop Effect Sounds | https://opengameart.org/content/pop-effect-sounds | CC0 | assets/sounds/blow.mp3, assets/sounds/hit1.mp3, assets/sounds/hit2.mp3 |
+| Kenney, Sci-Fi Sounds | https://opengameart.org/content/sci-fi-sounds | CC0 | assets/sounds/blow.mp3, assets/sounds/whoosh.mp3 |
+| wubitog, 3 Pop Sounds | https://opengameart.org/content/3-pop-sounds | CC0 | assets/sounds/bpop.mp3, assets/sounds/far.mp3, assets/sounds/home.mp3, assets/sounds/pop1.mp3, assets/sounds/pop2.mp3, assets/sounds/pop3.mp3, assets/sounds/reveal1.mp3, assets/sounds/reveal2.mp3, assets/sounds/reveal3.mp3 |
+| Kenney, Interface Sounds | https://opengameart.org/content/interface-sounds | CC0 | assets/sounds/buy.mp3, assets/sounds/carry.mp3, assets/sounds/click.mp3, assets/sounds/close.mp3, assets/sounds/coin.mp3, assets/sounds/coins.mp3, assets/sounds/far.mp3, assets/sounds/nope.mp3, assets/sounds/open.mp3, assets/sounds/reveal1.mp3, assets/sounds/reveal2.mp3, assets/sounds/reveal3.mp3, assets/sounds/six.mp3, assets/sounds/star.mp3, assets/sounds/tick.mp3, assets/sounds/toggle.mp3, assets/sounds/wrap.mp3, assets/sounds/zoom.mp3 |
+| Kenney, 85 Short Music Jingles | https://opengameart.org/content/85-short-music-jingles | CC0 | assets/sounds/card.mp3, assets/sounds/fanfare.mp3, assets/sounds/gift.mp3, assets/sounds/home.mp3, assets/sounds/promote.mp3, assets/sounds/rare.mp3, assets/sounds/round.mp3, assets/sounds/rush.mp3, assets/sounds/unlock.mp3 |
+| cogitollc, Pop sounds | https://opengameart.org/content/pop-sounds | CC0 | assets/sounds/carry.mp3 |
+| AntumDeluge, Quail sound | https://opengameart.org/content/quail-sound | CC0 | assets/sounds/chirp.mp3 |
+| rubberduck, 100 CC0 SFX #2 | https://opengameart.org/content/100-cc0-sfx-2 | CC0 | assets/sounds/hit1.mp3, assets/sounds/hit2.mp3, assets/sounds/wood1.mp3, assets/sounds/wood2.mp3 |
+| Jofae, Swing Woosh (Freesound 389590) | https://freesound.org/s/389590/ | CC0 | assets/sounds/jump.mp3 |
+| rubberduck, 100 CC0 SFX, with Freesound 446639 (CC0) | https://opengameart.org/content/100-cc0-sfx | CC0 | assets/sounds/land.mp3 |
+| rubberduck, 40 CC0 water / splash / slime SFX | https://opengameart.org/content/40-cc0-water-splash-slime-sfx | CC0 | assets/sounds/plop.mp3, assets/sounds/splash.mp3, assets/sounds/wrap.mp3 |
+| Freesound 580301 | https://freesound.org/s/580301/ | CC0 | assets/sounds/promote.mp3 |
+| PWL, Bell dings/chimes | https://opengameart.org/content/bell-dingschimes | CC0 | assets/sounds/rare.mp3, assets/sounds/reveal1.mp3, assets/sounds/reveal2.mp3, assets/sounds/reveal3.mp3, assets/sounds/rush.mp3, assets/sounds/six.mp3, assets/sounds/soon.mp3, assets/sounds/star.mp3 |
+| TinyWorlds, Different steps | https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud | CC0 | assets/sounds/step1.mp3, assets/sounds/step2.mp3, assets/sounds/step3.mp3 |
+| D.jones, Elephant Trumpets Growls (Freesound 527845) | https://freesound.org/s/527845/ | CC0 | assets/sounds/v_big.mp3 |
+| AntumDeluge, Peacock chirp | https://opengameart.org/content/peacock-chirp | CC0 | assets/sounds/v_bird.mp3 |
+| IgnasD, Meow | https://opengameart.org/content/meow | CC0 | assets/sounds/v_cat.mp3 |
+| BOAAY, Baby Chicks Chirp (Freesound 519193) | https://freesound.org/s/519193/ | CC0 | assets/sounds/v_chick.mp3 |
+| Zozzy, z-moo01 (Freesound 59245) | https://freesound.org/s/59245/ | CC0 | assets/sounds/v_cow.mp3 |
+| rubberduck, 80 CC0 creature SFX | https://opengameart.org/content/80-cc0-creature-sfx | CC0 | assets/sounds/v_dog.mp3, assets/sounds/v_soft.mp3, assets/sounds/v_squeak.mp3 |
+| EZduzziteh, Ribbit frog sounds | https://opengameart.org/content/ribbit-frog-sounds | CC0 | assets/sounds/v_frog.mp3 |
+| shakezerz, lion (Freesound 684527) | https://freesound.org/s/684527/ | CC0 | assets/sounds/v_growl.mp3, assets/sounds/v_roar.mp3 |
+| shadoWisp, horse neigh shortened (Freesound 269571) | https://freesound.org/s/269571/ | CC0 | assets/sounds/v_horse.mp3 |
+| qubodup, Pig Oink (Freesound 442906) | https://freesound.org/s/442906/ | CC0 | assets/sounds/v_pig.mp3 |
+| AntumDeluge, Penguin sounds | https://opengameart.org/content/penguin-sounds | CC0 | assets/sounds/v_seal.mp3 |
+| AntumDeluge, Sheep baa | https://opengameart.org/content/sheep-baa | CC0 | assets/sounds/v_sheep.mp3 |
+| farfadet46, Bubbles pop | https://opengameart.org/content/bubbles-pop | CC0 | assets/sounds/wrap.mp3 |
+| Tarush Singhal, Happy Ukelele (Island Surfing Theme) | https://opengameart.org/content/happy-ukelele-island-surfing-theme | CC0 | assets/music/camp.mp3 |
+| KarateStudios, Seaside Village | https://opengameart.org/content/seaside-village | CC0 | assets/music/lookout.mp3 |
+| TinyWorlds, Happy Adventure (Loop) | https://opengameart.org/content/happy-adventure-loop | CC0 | assets/music/rush.mp3 |
+| The Fredoka Project Authors, Fredoka | https://fonts.google.com/specimen/Fredoka | OFL 1.1 | assets/fonts/fredoka.woff2 |
+| Made for this game |  | our own | assets/tex/fx.png, js/icons.js |
+| three.js authors, three.js r170 | https://threejs.org | MIT | vendor/three.module.min.js |
+
+=== Fredoka ===
+
+Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+=== three.js ===
+
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

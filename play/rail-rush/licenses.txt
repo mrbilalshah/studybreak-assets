@@ -1,0 +1,395 @@
+Rail Rush is made by Classroom Connect and uses the free and open-source work below.
+CC0 work needs no credit; it is listed here with thanks to the people who made it.
+
+| Source | Link | Licence | Files |
+| Kenney, Train Kit | https://opengameart.org/content/train-kit | CC0 | props.bin, lods.bin |
+| Kenney, City Kit (Roads) | https://opengameart.org/content/city-kit-roads | CC0 | props.bin |
+| Kenney, Factory Kit | https://opengameart.org/content/factory-kit | CC0 | props.bin |
+| Kenney, City Kit (Suburban) | https://opengameart.org/content/city-kit-suburban | CC0 | props.bin, lods.bin |
+| Kenney, City Kit (Commercial) | https://opengameart.org/content/city-kit-commercial | CC0 | props.bin, lods.bin |
+| Kenney, City Kit (Industrial) | https://opengameart.org/content/city-kit-industrial | CC0 | props.bin, lods.bin |
+| Kenney, Nature Kit | https://opengameart.org/content/nature-kit | CC0 | props.bin, lods.bin |
+| Kenney, Holiday Kit | https://opengameart.org/content/holiday-kit | CC0 | props.bin, custom.bin, lods.bin |
+| Kenney, Watercraft Kit | https://opengameart.org/content/watercraft-kit | CC0 | props.bin, lods.bin |
+| Kenney, Fantasy Town Kit | https://opengameart.org/content/fantasy-town-kit | CC0 | props.bin |
+| Kenney, Survival Kit | https://opengameart.org/content/survival-kit | CC0 | props.bin |
+| Kenney, Platformer Kit | https://opengameart.org/content/platformer-kit | CC0 | props.bin, custom.bin |
+| Kenney, Mini Skate | https://opengameart.org/content/mini-skate | CC0 | props.bin |
+| Kenney, Car Kit | https://opengameart.org/content/car-kit | CC0 | props.bin |
+| Teh_Bucket, Sneakers | https://opengameart.org/content/sneakers | CC0 | custom.bin |
+| Teh_Bucket, Hats / Clothing / Props | https://opengameart.org/content/hats-clothing-props | CC0 | acc.bin, lods.bin |
+| tiko479, Short Dreads | https://opengameart.org/content/short-dreads | CC0 | acc.bin, lods.bin |
+| Quaternius, Animated LowPoly Robot | https://opengameart.org/content/animated-lowpoly-robot | CC0 | robot.bin, lods.bin |
+| Kenney, Animated Characters Protagonists | https://opengameart.org/content/animated-characters-protagonists | CC0 | lods.bin, chars.bin, skins/remy.png, skins/zara.png, skins/tobi.png, skins/priya.png, skins/nico.png, skins/juno.png, skins/sterling.png, skins/nova.png |
+| Kenney, Animal Pack Remastered | https://opengameart.org/content/animal-pack-remastered | CC0 | textures/murals.webp |
+| Lettering set in Bangers, Rubik Wet Paint and Sedgwick Ave Display (Google Fonts) | https://fonts.google.com/ | SIL OFL 1.1 | textures/murals.webp |
+| Poly Haven, Ganges River Pebbles | https://polyhaven.com/a/ganges_river_pebbles | CC0 | textures/pebbles.webp |
+| Kenney, Particle Pack | https://opengameart.org/content/particle-pack-80-sprites | CC0 | textures/fx.png, textures/glow.png |
+| Kenney, Game icons | https://opengameart.org/content/game-icons | CC0 | icons/cart.webp, icons/check.webp, icons/cross.webp, icons/fast.webp, icons/full.webp, icons/gear.webp, icons/home.webp, icons/left.webp, icons/list.webp, icons/lock.webp, icons/medal.webp, icons/music.webp, icons/pause.webp, icons/person.webp, icons/right.webp, icons/sound.webp, icons/soundoff.webp, icons/star.webp, icons/trophy.webp |
+| Astigmatic, Luckiest Guy (Google Fonts, via Fontsource) | https://fonts.google.com/specimen/Luckiest+Guy | SIL OFL 1.1 | fonts/LuckiestGuy.woff2 |
+| The Nunito Project Authors, Nunito (Google Fonts, via Fontsource) | https://fonts.google.com/specimen/Nunito | SIL OFL 1.1 | fonts/Nunito-ExtraBold.woff2, fonts/Nunito-Black.woff2 |
+| IanStarGem, Chippy alarm (Freesound 341819) | https://freesound.org/s/341819/ | CC0 | sounds/alarm.mp3 |
+| Danjocross, Clean fast Swoosh (Freesound 507466) | https://freesound.org/s/507466/ | CC0 | sounds/board.mp3, sounds/lane.mp3, sounds/roll.mp3 |
+| Kenney, 63 Digital sound effects | https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc | CC0 | sounds/board.mp3, sounds/power.mp3, sounds/powerEnd.mp3 |
+| magnuswaker, Boing 2 (Freesound 540790) | https://freesound.org/s/540790/ | CC0 | sounds/boing.mp3 |
+| Kenney, Interface Sounds | https://opengameart.org/content/interface-sounds | CC0 | sounds/boxin.mp3, sounds/bump.mp3, sounds/buy.mp3, sounds/coin.mp3, sounds/deny.mp3, sounds/pick.mp3 |
+| Spring Spring, Magic Words + Healing Sound Effect | https://opengameart.org/content/magic-words-healing-sound-effect | CC0 | sounds/boxopen.mp3 |
+| danlucaz, Box Falling Down (Freesound 500283) | https://freesound.org/s/500283/ | CC0 | sounds/break.mp3 |
+| florianreichelt, Woosh (Freesound 683096) | https://freesound.org/s/683096/ | CC0 | sounds/break.mp3, sounds/jetup.mp3, sounds/swoosh.mp3 |
+| Kenney, 50 RPG sound effects | https://opengameart.org/content/50-rpg-sound-effects | CC0 | sounds/buy.mp3, sounds/roll.mp3 |
+| Qvantor, Cartoon Spin Whirl (Freesound 882288) | https://freesound.org/s/882288/ | CC0 | sounds/caught.mp3 |
+| Mrguff, Hit Impact (Freesound 369711) | https://freesound.org/s/369711/ | CC0 | sounds/caught.mp3, sounds/landRoof.mp3, sounds/stumble.mp3 |
+| Kenney, UI Pack | https://opengameart.org/content/ui-pack | CC0 | sounds/click.mp3 |
+| PWL, Bell dings/chimes | https://opengameart.org/content/bell-dingschimes | CC0 | sounds/coin.mp3 |
+| egomassive, Smash (Freesound 536777) | https://freesound.org/s/536777/ | CC0 | sounds/crash.mp3 |
+| Hakren, Iron-Wood Slam (Freesound 372877) | https://freesound.org/s/372877/ | CC0 | sounds/crash.mp3 |
+| chungus43A, Prague Metro Line A Chime (Freesound 724058) | https://freesound.org/s/724058/ | CC0 | sounds/district.mp3 |
+| mdkieran, Achievement | https://opengameart.org/content/achievement | CC0 | sounds/fanfare.mp3 |
+| polymorpheva, rocky mtns train horn (Freesound 91558) | https://freesound.org/s/91558/ | CC0 | sounds/horn.mp3 |
+| qubodup, Soft Subtle Sci-Fi Hovercraft Engine Humm (Freesound 861960) | https://freesound.org/s/861960/ | CC0 | sounds/hum.mp3 |
+| velcronator, Jetpack SFX Looped 06 (Freesound 733986) | https://freesound.org/s/733986/ | CC0 | sounds/jet.mp3 |
+| Jofae, Swing Woosh (Freesound 389590) | https://freesound.org/s/389590/ | CC0 | sounds/jump.mp3, sounds/near.mp3 |
+| SkySpeira, achievement-sparkle (Freesound 715067) | https://freesound.org/s/715067/ | CC0 | sounds/key.mp3 |
+| IPaddeh, Jump Landing Wood 02 (Freesound 422869) | https://freesound.org/s/422869/ | CC0 | sounds/land.mp3 |
+| GiocoSound, SFX Steps Gravel Run (Freesound 401346) | https://freesound.org/s/401346/ | CC0 | sounds/land.mp3, sounds/step0.mp3, sounds/step1.mp3, sounds/step2.mp3, sounds/step3.mp3 |
+| nate_asdfg, Footsteps on Metal Floor (Freesound 463811) | https://freesound.org/s/463811/ | CC0 | sounds/landRoof.mp3, sounds/roof0.mp3, sounds/roof1.mp3, sounds/roof2.mp3 |
+| MLaudio, cartoon wink magic sparkle (Freesound 511485) | https://freesound.org/s/511485/ | CC0 | sounds/letter.mp3 |
+| Spring Spring, Pleasing Bell Sound Effect | https://opengameart.org/content/pleasing-bell-sound-effect | CC0 | sounds/mission.mp3 |
+| dersinnsspace, Long-haul train passing by very fast (Freesound 417660) | https://freesound.org/s/417660/ | CC0 | sounds/pass.mp3 |
+| colorsCrimsonTears, Heal - Rpg (Freesound 562292) | https://freesound.org/s/562292/ | CC0 | sounds/revive.mp3 |
+| LuKaiX, Rewind Short (Freesound 700527) | https://freesound.org/s/700527/ | CC0 | sounds/rewind.mp3 |
+| BeroundSound, steps in sand (Freesound 693590) | https://freesound.org/s/693590/ | CC0 | sounds/snow0.mp3, sounds/snow1.mp3, sounds/snow2.mp3 |
+| EFindlay, Springy jump (Freesound 663831) | https://freesound.org/s/663831/ | CC0 | sounds/spring.mp3 |
+| itinerantmonk108, Boston T Subway Ding (Freesound 742839) | https://freesound.org/s/742839/ | CC0 | sounds/start.mp3 |
+| LilMati, Cartoon, Dizzy 06 (Freesound 455266) | https://freesound.org/s/455266/ | CC0 | sounds/stumble.mp3 |
+| deleted_user_2104797, Body fall 01 (Freesound 346695) | https://freesound.org/s/346695/ | CC0 | sounds/thud.mp3 |
+| Fupi, Funky Disco Beats to Boogie/Woogie to | https://opengameart.org/content/funky-disco-beats-to-boogiewoogie-to | CC0 | music/run.mp3 |
+| Joth, Funked Up | https://opengameart.org/content/funked-up | CC0 | music/menu.mp3 |
+| three.js r170 | https://threejs.org | MIT | vendor/three.module.min.js |
+| Rail Rush build | made for this game | Our own work | everything marked "Our own work" in ASSETS.md |
+
+=== three.js ===
+
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+=== Luckiest Guy ===
+
+Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+
+=== Nunito ===
+
+Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

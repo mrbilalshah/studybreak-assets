@@ -1,0 +1,296 @@
+Snake Arena is made by Classroom Connect and uses the free and open-source work below.
+CC0 work needs no credit; it is listed here with thanks to the people who made it.
+
+| Source | Link | Licence | Files |
+| Kenney, Food Kit | https://opengameart.org/content/food-kit | CC0 | data/kit.bin |
+| Kay Lousberg, KayKit Spooktober Seasonal Pack | https://kaylousberg.itch.io/kaykit-spooktober | CC0 | data/kit.bin |
+| Kenney, Holiday Kit | https://opengameart.org/content/holiday-kit | CC0 | data/kit.bin |
+| Kay Lousberg, KayKit Mini-Game Variety Pack | https://opengameart.org/content/kaykit-mini-game-variety-pack-12 | CC0 | data/kit.bin |
+| Kenney, Platformer Kit | https://opengameart.org/content/platformer-kit | CC0 | data/kit.bin |
+| Kenney, Nature Kit | https://opengameart.org/content/nature-kit | CC0 | data/kit.bin |
+| Kenney, Fantasy Town Kit | https://opengameart.org/content/fantasy-town-kit | CC0 | data/kit.bin |
+| Kenney, Graveyard Kit | https://opengameart.org/content/graveyard-kit | CC0 | data/kit.bin |
+| Kenney, Survival Kit | https://opengameart.org/content/survival-kit | CC0 | data/kit.bin |
+| Kay Lousberg, KayKit Restaurant Bits | https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 | CC0 | data/kit.bin |
+| Kay Lousberg, KayKit Furniture Bits | https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 | CC0 | data/kit.bin |
+| Kenney, Castle Kit | https://opengameart.org/content/castle-kit | CC0 | data/kit.bin |
+| Kenney, Pirate Kit | https://opengameart.org/content/pirate-kit | CC0 | data/kit.bin |
+| Kenney, Cube Pets | https://opengameart.org/content/cube-pets | CC0 | data/kit.bin |
+| Kenney, Car Kit | https://opengameart.org/content/car-kit | CC0 | data/kit.bin |
+| Kenney, Marble Kit | https://opengameart.org/content/marble-kit | CC0 | data/kit.bin |
+| Quaternius, Ultimate Space Kit | https://quaternius.com/packs/ultimatespacekit.html | CC0 | data/kit.bin |
+| Kay Lousberg, KayKit Space Base Bits | https://kaylousberg.itch.io/space-base-bits | CC0 | data/kit.bin |
+| Kay Lousberg, KayKit Halloween Bits | https://kaylousberg.itch.io/halloween-bits | CC0 | data/kit.bin |
+| Kenney, Space Station Kit | https://opengameart.org/content/space-station-kit | CC0 | data/kit.bin |
+| Kenney, Particle Pack | https://opengameart.org/content/particle-pack-80-sprites | CC0 | tex/fx.webp |
+| Kenney, Splat Pack | https://kenney.nl/assets/splat-pack | CC0 | tex/fx.webp |
+| Poly Haven, Rough Linen | https://polyhaven.com/a/rough_linen | CC0 | tex/t_cloth.webp |
+| Poly Haven, Floor Tiles 06 | https://polyhaven.com/a/floor_tiles_06 | CC0 | tex/t_floor.webp |
+| Poly Haven, Leafy Grass | https://polyhaven.com/a/leafy_grass | CC0 | tex/t_grass.webp |
+| Poly Haven, White Plaster 02 | https://polyhaven.com/a/white_plaster_02 | CC0 | tex/t_icing.webp |
+| Poly Haven, Rock Ground | https://polyhaven.com/a/rock_ground | CC0 | tex/t_moon.webp |
+| Poly Haven, Coast Sand 01 | https://polyhaven.com/a/coast_sand_01 | CC0 | tex/t_sand.webp |
+| ambientCG, Snow006 | https://ambientcg.com/view?id=Snow006 | CC0 | tex/t_snow.webp |
+| Poly Haven, Brown Mud Leaves 01 | https://polyhaven.com/a/brown_mud_leaves_01 | CC0 | tex/t_soil.webp |
+| Poly Haven, Wood Floor | https://polyhaven.com/a/wood_floor | CC0 | tex/t_wood.webp |
+| StarNinjas, 7 Eating Crunches | https://opengameart.org/content/7-eating-crunches | CC0 | sounds/crunch0.mp3, sounds/crunch1.mp3, sounds/crunch2.mp3, sounds/crunch3.mp3, sounds/crunch4.mp3 |
+| Freesound / OpenGameArt recordings: Kalimba C2; Kalimba A4.wav; Kalimba Notes | https://freesound.org/s/536550/ https://freesound.org/s/441135/ https://freesound.org/s/683952/ | CC0 | sounds/note.mp3 |
+| rubberduck, 80 CC0 creature SFX | https://opengameart.org/content/80-cc0-creature-sfx | CC0 | sounds/gulp.mp3, sounds/burp.mp3, sounds/roar.mp3, sounds/bossbite.mp3, sounds/bossdown.mp3, sounds/down.mp3, sounds/hurt.mp3, sounds/equip.mp3 |
+| qubodup, 8 wet squish, slurp impacts | https://opengameart.org/content/8-wet-squish-slurp-impacts | CC0 | sounds/slurp.mp3 |
+| rubberduck 100 CC0 SFX | https://opengameart.org/content/100-cc0-sfx | CC0 | sounds/splat0.mp3, sounds/splat1.mp3, sounds/bossbite.mp3, sounds/bump.mp3, sounds/knock.mp3 |
+| rubberduck 40 CC0 water SFX | https://opengameart.org/content/40-cc0-water-splash-slime-sfx | CC0 | sounds/splat0.mp3, sounds/splat1.mp3 |
+| AntumDeluge, Apple Bite | https://opengameart.org/content/apple-bite | CC0 | sounds/chomp.mp3 |
+| fvcalderan, Crunchy bite | https://opengameart.org/content/crunchy-bite | CC0 | sounds/chomp.mp3 |
+| Kenney, Interface Sounds | https://opengameart.org/content/interface-sounds | CC0 | sounds/coin.mp3 |
+| PWL, Bell dings/chimes | https://opengameart.org/content/bell-dingschimes | CC0 | sounds/coin.mp3 |
+| Kenney, 63 Digital sound effects | https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc | CC0 | sounds/power.mp3, sounds/magnet.mp3 |
+| Kenney Sci-Fi Sounds, rubberduck 100 CC0 SFX + Kenney, Interface Sounds | https://opengameart.org/content/sci-fi-sounds https://opengameart.org/content/100-cc0-sfx https://opengameart.org/content/interface-sounds | CC0 | sounds/speed.mp3 |
+| Spring Spring, Pleasing Bell Sound Effect | https://opengameart.org/content/pleasing-bell-sound-effect | CC0 | sounds/level.mp3 |
+| Kenney Music Jingles | https://opengameart.org/content/85-short-music-jingles | CC0 | sounds/tier.mp3, sounds/bossdown.mp3, sounds/down.mp3 |
+| Kenney Sci-Fi Sounds | https://opengameart.org/content/sci-fi-sounds | CC0 | sounds/rumble.mp3, sounds/bossbite.mp3 |
+| Freesound 446639 | https://freesound.org/s/446639/ | CC0 | sounds/bump.mp3 |
+| Kenney Sci-Fi Sounds, rubberduck 100 CC0 SFX | https://opengameart.org/content/sci-fi-sounds https://opengameart.org/content/100-cc0-sfx | CC0 | sounds/dash.mp3 |
+| colorsCrimsonTears, Heal - Rpg (Freesound 562292) | https://freesound.org/s/562292/ | CC0 | sounds/revive.mp3 |
+| mdkieran, Achievement | https://opengameart.org/content/achievement | CC0 | sounds/win.mp3 |
+| Kenney 85 Short Music Jingles (cut) | https://opengameart.org/content/85-short-music-jingles | CC0 | sounds/lose.mp3 |
+| Kenney Interface Sounds | https://opengameart.org/content/interface-sounds | CC0 | sounds/tick.mp3, sounds/click.mp3, sounds/open.mp3, sounds/close.mp3, sounds/toggle.mp3, sounds/nope.mp3, sounds/buy.mp3, sounds/equip.mp3 |
+| Kenney Interface Sounds, rubberduck 25 CC0 bang / firework SFX | https://opengameart.org/content/interface-sounds https://opengameart.org/content/25-cc0-bang-firework-sfx | CC0 | sounds/go.mp3 |
+| Kenney Digital Audio, rubberduck 100 CC0 SFX, Kenney Interface Sounds | https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc https://opengameart.org/content/100-cc0-sfx https://opengameart.org/content/interface-sounds | CC0 | sounds/unlock.mp3 |
+| Kenney Interface Sounds, rubberduck 100 CC0 SFX | https://opengameart.org/content/interface-sounds https://opengameart.org/content/100-cc0-sfx | CC0 | sounds/star.mp3 |
+| Kenney RPG Audio | https://opengameart.org/content/50-rpg-sound-effects | CC0 | sounds/count.mp3 |
+| rubberduck 100 CC0 SFX, rubberduck 40 CC0 water SFX | https://opengameart.org/content/100-cc0-sfx https://opengameart.org/content/40-cc0-water-splash-slime-sfx | CC0 | sounds/spawn.mp3 |
+| Freesound 580301 | https://freesound.org/s/580301 | CC0 | sounds/cheer.mp3 |
+| Freesound: craigsmith, Short Wind Loop (cut) | https://freesound.org/s/817190/ | CC0 | sounds/l_dash.mp3 |
+| Kenney Sci-Fi Sounds (looped, filtered) | https://opengameart.org/content/sci-fi-sounds | CC0 | sounds/l_heart.mp3 |
+| TinyWorlds, Happy Adventure (Loop) | https://opengameart.org/content/happy-adventure-loop | CC0 | music/menu.mp3 |
+| celestialghost8, Summer Sunday | https://opengameart.org/content/summer-sunday | CC0 | music/garden.mp3 |
+| congusbongus, The Fridge is Hungry | https://opengameart.org/content/the-fridge-is-hungry | CC0 | music/kitchen.mp3 |
+| HaelDB, Feel good island | https://opengameart.org/content/feel-good-island | CC0 | music/beach.mp3 |
+| Fupi, Wacky Workings | https://opengameart.org/content/wacky-workings | CC0 | music/toys.mp3 |
+| 3xBlast, Happy synths loop with slight christmas feeling | https://opengameart.org/content/happy-synths-loop-with-slight-christmas-feeling | CC0 | music/snow.mp3 |
+| CodeManu, Magic Space | https://opengameart.org/content/magic-space | CC0 | music/moon.mp3 |
+| Zane Little Music, Spooky Action Loop ["Hallow Quest"] | https://opengameart.org/content/spooky-action-loop-hallow-quest | CC0 | music/patch.mp3 |
+| haruta, candy day | https://opengameart.org/content/candy-day | CC0 | music/candy.mp3 |
+| MintoDog, Joyful Jungle | https://opengameart.org/content/joyful-jungle | CC0 | music/boss.mp3 |
+| Juan Montoreano, Lilita One (Google Fonts) | https://fonts.google.com/specimen/Lilita+One | SIL OFL 1.1 | fonts/lilita.woff2 |
+| Rasmus Andersson, Inter | https://rsms.me/inter/ | SIL OFL 1.1 | fonts/inter-latin-500-normal.woff2, fonts/inter-latin-600-normal.woff2, fonts/inter-latin-700-normal.woff2 |
+| Lucide | https://lucide.dev/ | ISC | js/icons.js |
+| three.js authors | https://threejs.org/ | MIT | vendor/three.module.min.js |
+
+=== LilitaOne ===
+
+Copyright (c) 2011 Juan Montoreano (juan@remolacha.biz), with Reserved Font Names "Lilita One"
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+=== inter ===
+
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+=== three.js ===
+
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

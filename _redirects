@@ -24,6 +24,16 @@
 /games/rhythm/ / 301
 /games/rhythm / 301
 
+# 31 Dec 2026: the licensed Playgama games removed, which emptied these.
+/games/idle/ /games/relaxing/ 301
+/games/idle /games/relaxing/ 301
+/games/puzzle/ / 301
+/games/puzzle / 301
+/games/strategy/ / 301
+/games/strategy / 301
+/games/horror/ / 301
+/games/horror / 301
+
 # Removed blog posts
 /blog/minecraft-browser-school-guide/ /blog/ 301
 /blog/minecraft-browser-school-guide /blog/ 301

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Bubble Ranger</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="game.js">
+</head>
+<body>
+<div id="view"></div>
+<div id="lines"></div><div id="vig"></div>
+<div id="tags"></div>
+<div id="hud" class="off">
+  <div id="clocks"><button class="pill" id="p-rush" data-act="open" data-v="clock"><i data-i="star"></i><span>Rare Parade</span><b></b></button><button class="pill" id="p-round" data-act="open" data-v="clock"><i data-i="paw"></i><span>New animals</span><b></b></button></div>
+  <div id="tops"><button class="ib" data-act="open" data-v="board" aria-label="Camp board"><i data-i="trophy"></i><kbd>L</kbd></button><button class="ib" id="b-mute" data-act="mute" aria-label="Sound on or off"><i data-i="sound"></i><kbd>M</kbd></button><button class="ib" data-act="open" data-v="settings" aria-label="Settings"><i data-i="gear"></i></button><button class="ib" data-act="pause" aria-label="Pause"><i data-i="pause"></i><kbd>P</kbd></button></div>
+  <div id="left" class="col"><button class="sb g" data-act="open" data-v="boosts" id="b-boosts"><i data-i="bolt"></i><span>Boosts</span><kbd>B</kbd></button><button class="sb v" data-act="open" data-v="outfits"><i data-i="shirt"></i><span>Outfits</span><kbd>O</kbd></button><button class="sb b" data-act="open" data-v="guide" id="b-guide"><i data-i="book"></i><span>Guide</span><kbd>I</kbd></button><button class="sb p" data-act="open" data-v="promote" id="b-promote"><i data-i="badge"></i><span>Promote</span></button></div>
+  <div id="right" class="col"><button class="sb o" data-act="open" data-v="animals" id="b-animals"><i data-i="paw"></i><span>Animals</span><kbd>G</kbd></button><button class="sb b" data-act="open" data-v="blasters" id="b-blasters"><i data-i="blaster"></i><span>Blasters</span><kbd>F</kbd></button><button class="sb v" data-act="open" data-v="gifts" id="b-gifts"><i data-i="watch"></i><span id="giftt">5:00</span></button><button class="sb g" data-act="open" data-v="daily" id="b-daily"><i data-i="gift"></i><span>Daily</span></button></div>
+  <div id="stats"><div class="st r"><i data-i="target"></i><b id="s-range">10</b><div class="np"><div class="bar"><i id="s-bar"></i></div><small id="s-next"></small></div></div><div class="st c"><i data-i="coins"></i><b id="s-coins">0</b><small id="s-inc"></small></div></div>
+  <div id="quick"></div>
+</div>
+<div id="banner"><small></small><b></b><span></span></div>
+<div id="news"></div>
+<div id="scope" class="off">
+  <div id="cross"><i></i><i></i><i></i><i></i><u></u></div><div id="aimtag"></div>
+  <div id="zoomer"><button id="zin" aria-label="Zoom in"><kbd>W</kbd><b>+</b></button><div class="tr"><i id="zfill"></i><em id="zknob"></em><s id="zmark"></s></div><button id="zout" aria-label="Zoom out"><kbd>S</kbd><b>&minus;</b></button><span id="zval">x1.0</span></div>
+  <div id="reach"><small id="r-txt"></small><div class="rb" id="r-bar"></div></div>
+  <button id="fireb" aria-label="Blow a bubble"><i data-i="bubble"></i></button>
+</div>
+<div id="luck"><div class="lt"><i data-i="clover"></i><b>Luck <em>x1</em></b></div><div class="ls"></div></div>
+<div id="reveal"><b class="odds"></b><b class="name"></b><b class="traits"></b></div>
+<button id="leaveb" class="btn red off" data-act="leave"><span>Leave</span><small></small><kbd>E</kbd></button>
+<button id="actb" class="btn yellow off" data-act="use"><span></span><kbd>E</kbd></button>
+<div id="big"></div><div id="toast"></div>
+<div id="keys"></div>
+<div id="stick"><div id="knob"></div></div><button id="jumpb" aria-label="Jump"><i data-i="up"></i></button>
+<div id="ui"></div>
+<div id="load"><div class="logo"><span data-t="Bubble">Bubble</span><span data-t="Ranger">Ranger</span></div><div class="lb"><i id="lbar"></i></div></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Crumb Clicker</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Crumb Clicker: click the big cookie, hire grandmas, build farms and factories, and grow the biggest bakery in the universe.">
+<link rel="icon" href="assets/cookie/mini.png">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="game.js">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <filter id="sil" color-interpolation-filters="sRGB" x="-10%" y="-10%" width="120%" height="120%"><feMorphology in="SourceAlpha" operator="dilate" radius="1.5"/><feGaussianBlur stdDeviation="2"/><feColorMatrix values="0 0 0 0 .53  0 0 0 0 .475  0 0 0 0 .43  0 0 0 8 -3.6"/></filter>
+  <symbol id="i-stats" viewBox="0 0 32 32"><rect x="2.5" y="18" width="7" height="11" rx="2"/><rect x="12.5" y="10.5" width="7" height="18.5" rx="2"/><rect x="22.5" y="3" width="7" height="26" rx="2"/></symbol>
+  <symbol id="i-legacy" viewBox="0 0 32 36"><path d="M8.5 20.5 4 29.5l4.6-.6 2.6 4.1 3.6-8.4M23.500 20.500 28 29.500l-4.600-.6-2.600 4.100-3.600-8.400"/><circle cx="16" cy="13" r="11"/><path fill="currentColor" stroke="none" d="m16 6.800 1.900 3.900 4.300.6-3.100 3 .7 4.300-3.800-2-3.800 2 .7-4.300-3.100-3 4.300-.6z"/></symbol>
+  <symbol id="i-info" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13.500"/><path d="M16 14.500v8"/><circle fill="currentColor" stroke="none" cx="16" cy="9.600" r="1.700"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 32 32"><path d="M13.300 2.800h5.400l.9 3.900 2.500 1 3.400-2.100 3.800 3.800-2.100 3.400 1 2.500 3.100.8v5.300l-3.100.9-1 2.500 2.100 3.400-3.800 3.800-3.400-2.100-2.500 1-.9 1.300h-5.400l-.9-1.300-2.500-1-3.400 2.100-3.800-3.800 2.100-3.400-1-2.500-3.100-.9v-5.300l3.100-.8 1-2.500-2.100-3.400 3.800-3.800 3.400 2.100 2.500-1z" transform="translate(16 16) scale(.94 .97) translate(-16 -17)"/><circle cx="16" cy="16" r="4.600"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 32 32"><path d="m3 29 2.200-8.200L22.600 3.400a3.300 3.300 0 0 1 4.700 0l1.300 1.300a3.300 3.300 0 0 1 0 4.700L11.200 26.800zM19.500 6.500l6 6M5.200 20.800l6 6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 32 32"><path d="M4 4l24 24M28 4 4 28"/></symbol>
+  <symbol id="i-check" viewBox="0 0 32 32"><path d="m3 17 8.500 9L29 6"/></symbol>
+  <symbol id="i-bin" viewBox="0 0 32 32"><path d="M3.500 7.500h25M11 7V3.500h10V7M6 7.500l1.200 19.300a2.500 2.500 0 0 0 2.500 2.200h12.600a2.500 2.500 0 0 0 2.500-2.200L26 7.500M12.800 13v10M19.200 13v10"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 38 32"><path d="M3 11.500h5.500L18 3.500v25l-9.500-8H3zM24 11c2.300 2.800 2.300 7.200 0 10M29.500 5.500c5 6 5 15 0 21"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 38 32"><path d="M3 11.500h5.500L18 3.500v25l-9.500-8H3zM24.500 11.500l9 9M33.500 11.500l-9 9"/></symbol>
+  <symbol id="i-news" viewBox="0 0 44 36"><path fill="currentColor" stroke="none" d="M27.500 3.500v23.800L13 23.600l1.800 7.700a2.600 2.600 0 0 1-2 3.100l-2 .4a2.600 2.600 0 0 1-3-1.900L5.400 22.500A7 7 0 0 1 5.200 9.600L14 8z"/><path d="M33.500 9.500 38 4.500M35 15.500h7M33.500 21.500l4.500 5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 28"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 0a7.600 7.600 0 0 1 7.600 7.600V11h1A2.900 2.900 0 0 1 23.500 14v10.700A2.900 2.900 0 0 1 20.600 27.600H3.400A2.900 2.900 0 0 1 .5 24.700V14a2.900 2.900 0 0 1 2.900-3h1V7.600A7.600 7.600 0 0 1 12 0m0 3.300a4.300 4.300 0 0 0-4.300 4.300V11h8.600V7.600A4.300 4.300 0 0 0 12 3.300m0 11.700a2.500 2.500 0 0 0-1.300 4.600l-.5 3.900h3.600l-.5-3.900A2.500 2.500 0 0 0 12 15"/></symbol>
+</defs></svg>
+<div id="app">
+  <header id="top">
+    <div id="brand"><img src="assets/ui/logo.webp" alt=""><span>Crumb Clicker</span></div>
+    <div id="badges"><button id="cube" class="badge" hidden></button><button id="seasonBtn" class="badge" hidden></button></div>
+    <nav>
+      <button class="menuBtn" data-menu="stats"><svg><use href="#i-stats"/></svg><span>Stats</span></button>
+      <div id="legacyWrap"><button class="menuBtn" id="legacyBtn"><svg><use href="#i-legacy"/></svg><span>Legacy</span></button><div id="legacyMeter"><div></div></div><span id="legacyGain"></span></div>
+      <button class="menuBtn" data-menu="info"><svg><use href="#i-info"/></svg><span>Info</span></button>
+      <button class="menuBtn" data-menu="options"><svg><use href="#i-gear"/></svg><span>Options</span></button>
+    </nav>
+  </header>
+  <section id="left">
+    <canvas id="leftCanvas"></canvas>
+    <button id="bakeryName" title="Click to rename your bakery"><span></span><svg><use href="#i-pencil"/></svg></button>
+    <div id="cookieBox"><div id="cookieCount"><span id="cookieNum">0</span> <span id="cookieWord">cookies</span></div><div id="cpsLine"><span id="cpsNum">0</span> per second</div></div>
+    <div id="buffs"></div>
+    <div id="floats"></div>
+    <button id="cursorLvl" class="pill" hidden></button>
+    <button id="viewRows" class="pill phoneOnly">See bakery</button>
+  </section>
+  <section id="middle">
+    <div class="title"><span>My bakery</span></div>
+    <button id="closeRows" class="xBtn phoneOnly" aria-label="Back to the store"><svg><use href="#i-close"/></svg></button>
+    <div id="rowsWrap">
+      <div id="muted"></div>
+      <div id="welcome" hidden></div>
+      <div id="rows"></div>
+    </div>
+    <button id="ticker" title="Click for more news"><svg><use href="#i-news"/></svg><span id="tickerText"></span></button>
+    <div id="menu" hidden><button id="menuClose" class="xBtn" aria-label="Close"><svg><use href="#i-close"/></svg></button><div id="menuBody"></div></div>
+  </section>
+  <section id="store">
+    <div class="title"><span>Store</span></div>
+    <div id="upgradesWrap"><div class="sLabel">Upgrades</div><div id="upgradesBox"><div id="upgrades"></div></div></div>
+    <div id="buyBar">
+      <div id="bbMode" class="seg"><button data-mode="buy" class="on">Buy</button><button data-mode="sell">Sell</button></div>
+      <i></i>
+      <div id="bbBulk" class="seg"><button data-bulk="1" class="on">1</button><button data-bulk="10">10</button><button data-bulk="100">100</button><button data-bulk="-1" class="sellOnly">All</button></div>
+    </div>
+    <div id="products"></div>
+  </section>
+</div>
+<div id="goldLayer"></div>
+<div id="notes"><div id="notesMore"></div><div id="notesList"></div><button id="notesClear" aria-label="Close all">&times;</button></div>
+<div id="tooltip"></div>
+<div id="heaven" hidden>
+  <div id="heavenSky"></div>
+  <div id="heavenMap"><svg id="heavenLines"></svg><div id="heavenNodes"></div></div>
+  <div id="heavenZoom"><button data-z="1" aria-label="Zoom in">+</button><button data-z="-1" aria-label="Zoom out">&minus;</button></div>
+  <div id="heavenTop">
+    <div class="hTitle">Ascension</div>
+    <div class="hBox"><span>Prestige level</span><b id="hPrestige">0</b></div>
+    <div class="hBox"><span>Heavenly chips</span><b id="hChips">0</b></div>
+    <button id="reincarnate" class="btn primary">Reincarnate</button>
+  </div>
+</div>
+<div id="visitor" hidden></div>
+<div id="flash"></div>
+<div id="loading"><img src="assets/cookie/mini.png" alt=""><span>Warming the oven...</span></div>
+<div id="prompt" hidden><div id="promptBox"><div id="promptTitle"></div><div id="promptBody"></div><div id="promptButtons"></div></div></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Wreck Hill</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff211c'/%3E%3Ccircle cx='32' cy='32' r='24' fill='%2300091f'/%3E%3Cpath d='M32 32V12a20 20 0 0 0-20 20zM32 32v20a20 20 0 0 0 20-20z' fill='%23ffdc00'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="game.js">
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <div id="ui">
+    <div id="loading" class="screen show"><img class="llogo" src="assets/ui/logo.webp" alt="Wreck Hill"><div class="lbar"><i id="lfill"></i></div></div>
+
+    <div id="menu" class="screen">
+      <div class="side">
+      <img class="logo" src="assets/ui/logo.webp" alt="Wreck Hill">
+      <nav class="mlist">
+        <button class="btn big yellow" id="btnPlay"><i class="ic play"></i>Play</button>
+        <div class="mrow2"><button class="btn slim" id="btnSettings"><i class="ic gear"></i>Options</button><button class="btn slim" id="btnCredits"><i class="ic info"></i>Credits</button></div>
+      </nav>
+      </div>
+      <div class="corner"><button class="rnd" id="btnSound" aria-label="Sound on or off"><i class="ic sound"></i></button><button class="rnd" data-act="full" aria-label="Full screen"><i class="ic full"></i></button></div>
+      <div class="demo" id="demoTag"></div>
+    </div>
+
+    <div id="levels" class="screen shade">
+      <header><button class="rnd" data-act="menu" aria-label="Back"><i class="ic left"></i></button><h1>Pick a level</h1><div class="total"><i class="ic star"></i><b id="starTotal">0/30</b></div></header>
+      <div class="lgrid" id="levelGrid"></div>
+      <footer class="linfo">
+        <div class="ltxt"><h2 id="liName"></h2><p id="liDesc"></p></div>
+        <div class="lstat"><div><span>Difficulty</span><b id="liDiff"></b></div><div><span>Target</span><b id="liPar"></b></div><div><span>Best</span><b id="liBest"></b></div></div>
+        <button class="btn big yellow go" id="btnPlayNow">Play now!<i class="ic right"></i></button>
+      </footer>
+    </div>
+
+    <div id="rides" class="screen shade">
+      <header><button class="rnd" id="ridesBack" aria-label="Back"><i class="ic left"></i></button><h1>Choose your ride</h1><div class="total" id="rideFor"></div></header>
+      <div class="rgrid" id="rideGrid"></div>
+      <footer class="rinfo"><div class="keys" id="rideKeys"></div><button class="btn big yellow go" id="btnRide">Ride!<i class="ic right"></i></button></footer>
+    </div>
+
+    <div id="hud" class="screen">
+      <div class="htop"><button class="rnd" data-act="pause" aria-label="Menu"><i class="ic pause"></i></button><div class="pill" id="hName"></div><div class="track"><i id="hBar"></i><b id="hDot"></b><i class="ic target fin"></i></div><div class="pill time" id="hTime"></div><button class="rnd" data-act="settings" aria-label="Options"><i class="ic gear"></i></button></div>
+      <div id="fuel"><span>Rocket</span><div><i id="hFuel"></i></div></div>
+      <div id="wrecked"><div class="wk" id="wkTxt">Wrecked!</div><button class="btn yellow" data-act="restart"><i class="ic reset"></i>Try again</button><small>or press Enter</small></div>
+      <div id="touch">
+        <div class="tg left"><button data-k="left" aria-label="Lean back"><i class="ic left"></i></button><button data-k="right" aria-label="Lean forward"><i class="ic right"></i></button></div>
+        <div class="tg mid"><button data-k="shift" id="tShift"></button><button data-k="ctrl" id="tCtrl"></button><button data-k="z" class="ej">Eject</button></div>
+        <div class="tg right"><button data-k="space" class="sp" id="tSpace">Hop</button><div class="tv"><button data-k="up" class="goo" aria-label="Go"><i class="ic up"></i></button><button data-k="down" aria-label="Brake"><i class="ic down"></i></button></div></div>
+      </div>
+    </div>
+
+    <div id="pause" class="screen dim"><div class="panel">
+      <h3 id="pTitle"></h3><p class="sub" id="pSub"></p>
+      <button class="btn yellow" data-act="resume"><i class="ic play"></i>Resume</button><button class="btn" data-act="restart"><i class="ic reset"></i>Restart</button><button class="btn" data-act="rides" id="btnChange"><i class="ic grid"></i>Change ride</button><button class="btn" id="btnKeys"><i class="ic info"></i><span>Controls</span></button>
+      <div class="keys hide" id="pauseKeys"></div>
+      <button class="btn red" id="btnExit"><i class="ic exit"></i>Leave level</button>
+      <div class="prow"><button class="rnd" id="btnSound2" aria-label="Sound on or off"><i class="ic sound"></i></button><button class="rnd" data-act="settings" aria-label="Options"><i class="ic gear"></i></button><button class="rnd" data-act="full" aria-label="Full screen"><i class="ic full"></i></button></div>
+    </div></div>
+
+    <div id="won" class="screen dim"><div class="panel wide">
+      <h3 id="wTitle">Level complete!</h3><p class="sub" id="wName"></p>
+      <div class="goals"><div class="goal" id="g1"><i class="ic star"></i><span>Finish</span></div><div class="goal" id="g2"><i class="ic star"></i><span id="g2t">Under 0:30</span></div><div class="goal" id="g3"><i class="ic star"></i><span>In one piece</span></div></div>
+      <div class="wt"><div><span>Time</span><b id="wTime"></b></div><div><span>Best</span><b id="wBest"></b></div><div><span>Parts lost</span><b id="wLost"></b></div><div><span>Flips</span><b id="wFlips"></b></div></div><div class="newbest" id="newBest">New best time!</div>
+      <div class="brow"><button class="btn" data-act="levels"><i class="ic grid"></i>Levels</button><button class="btn" data-act="restart"><i class="ic reset"></i>Again</button><button class="btn yellow" id="btnNext">Next level<i class="ic right"></i></button></div>
+    </div></div>
+
+    <div class="wrap" id="pSettings"><div class="panel"><button class="x" aria-label="Close">&times;</button><h3>Options</h3>
+      <label class="opt">Sound effects<input type="checkbox" data-set="sound"></label><label class="opt">Music<input type="checkbox" data-set="music"></label><label class="opt">Show the clock<input type="checkbox" data-set="timer"></label><label class="opt">Camera shake<input type="checkbox" data-set="shake"></label>
+      <label class="opt">Touch buttons<select data-set="touch"><option value="auto">Auto</option><option value="on">On</option><option value="off">Off</option></select></label><label class="opt">Graphics<select data-set="light"><option value="auto">Auto</option><option value="full">Full</option><option value="light">Light (faster)</option></select></label>
+      <button class="btn red slim" id="btnReset"><i class="ic bin"></i>Reset times and stars</button></div></div>
+    <div class="wrap" id="pCredits"><div class="panel"><button class="x" aria-label="Close">&times;</button><h3>Credits</h3><p class="help">Physics: planck.js (MIT licence).<br>Fonts: Lilita One and Nunito (SIL Open Font Licence).<br>Models, sounds and icons: Kenney, KayKit (Kay Lousberg), rubberduck and other CC0 artists on OpenGameArt.<br>Music: "Children's March Theme" by Cleyton Kauffman and "Wacky Workings" by Fupi (both CC0).</p></div></div>
+    <div class="wrap" id="pAsk"><div class="panel"><h3 id="askT"></h3><div class="brow"><button class="btn slim" id="askNo">Cancel</button><button class="btn slim red" id="askYes">Yes</button></div></div></div>
+  </div>
+  <div id="turn"><div class="phone"></div><p>Turn your phone sideways to play</p></div>
+  <div id="toast"></div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

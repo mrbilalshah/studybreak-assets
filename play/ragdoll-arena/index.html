@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Ragdoll Arena</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff4d5a'/%3E%3Cpath d='M32 9l7 15 16 2-12 11 3 17-14-8-14 8 3-17L9 26l16-2z' fill='%23ffcf33' stroke='%231b2145' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="game.js">
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <div id="ui">
+    <div id="loading" class="screen show"><img src="assets/ui/logo.webp" alt="Ragdoll Arena"><div class="lbar"><i id="lfill"></i></div></div>
+
+    <div id="title" class="screen">
+      <img class="logo" src="assets/ui/logo.webp" alt="Ragdoll Arena">
+      <div class="tmenu">
+        <button class="btn huge red" id="bPlay"><span>Play</span><small id="playSub">Level 1</small></button>
+        <div class="trow"><button class="btn teal" id="bFree"><i class="ic wrench"></i>Free play</button><button class="btn yellow" id="bDolls"><i class="ic open"></i>Dummies</button><button class="btn blue" id="bLevels"><i class="ic grid"></i>Levels</button></div>
+      </div>
+      <div class="purse top"><i class="star"></i><b data-stars>0</b><i class="coin"></i><b data-coins>0</b></div>
+      <div class="corner"><button class="rnd" data-act="mute" aria-label="Sound on or off"><i class="ic sound"></i></button><button class="rnd" data-act="settings" aria-label="Settings"><i class="ic gear"></i></button><button class="rnd" data-act="full" aria-label="Full screen"><i class="ic full"></i></button></div>
+    </div>
+
+    <div id="levels" class="screen page">
+      <header><button class="rnd" data-act="title" aria-label="Back"><i class="ic left"></i></button><h1>Pick a playground</h1><div class="purse"><i class="star"></i><b data-stars>0</b><i class="coin"></i><b data-coins>0</b></div></header>
+      <div class="places" id="places"></div>
+      <div class="lgrid" id="lgrid"></div>
+    </div>
+
+    <div id="dolls" class="screen page">
+      <header><button class="rnd" data-act="title" aria-label="Back"><i class="ic left"></i></button><h1>Dressing room</h1><div class="purse"><i class="star"></i><b data-stars>0</b><i class="coin"></i><b data-coins>0</b></div></header>
+      <div class="dwrap"><div class="dshow bulbs"><canvas id="dBig" width="520" height="620"></canvas><h2 id="dName"></h2><p id="dLine"></p><button class="btn big green" id="dGo"></button></div><div class="dgrid" id="dgrid"></div></div>
+    </div>
+
+    <div id="hud" class="screen">
+      <div class="hl"><button class="rnd" data-act="pause" aria-label="Pause"><i class="ic pause"></i></button><div class="htitle"><b id="hLevel">Level 1</b><span id="hName"></span></div></div>
+      <div class="hgoals" id="hGoals"><span id="g1"><i class="star"></i>Finish</span><span id="g2"><i class="star"></i><b id="gClock">0</b></span><span id="g3"><i class="star"></i><em id="gText"></em></span></div>
+      <div class="hr"><div class="score"><small>Score</small><b id="hScore">0</b></div><button class="rnd" data-act="restart" aria-label="Restart"><i class="ic reset"></i></button><button class="btn slim purple" id="bSkip">Skip<i class="coin"></i>40</button></div>
+      <div id="combo"><b id="cN">x2</b><span>Combo</span><u><i id="cBar"></i></u></div>
+      <div id="tip"></div>
+      <div id="intro"><b id="iN"></b><span id="iName"></span><em id="iGoal"></em></div>
+    </div>
+
+    <div id="done" class="screen">
+      <div class="dpanel">
+        <div class="dtitle"><span>Level</span><span>complete!</span></div>
+        <div class="dstars"><i class="star"></i><i class="star"></i><i class="star"></i></div>
+        <ul class="dgoals"><li id="r1">Finish the level</li><li id="r2"></li><li id="r3"></li></ul>
+        <div class="dstats"><div><small>Score</small><b id="rScore"></b></div><div><small>Time</small><b id="rTime"></b></div><div><small>Coins</small><b id="rCoins"></b></div></div>
+        <div class="newp" id="rNew"></div>
+        <button class="btn big yellow" id="bReplay"><i class="ic reset"></i>Replay</button>
+        <button class="btn big green" id="bNext">Next<i class="ic right"></i></button>
+        <button class="link" data-act="levels">All levels</button>
+      </div>
+    </div>
+
+    <div id="free" class="screen">
+      <div class="hl"><button class="rnd" data-act="title" aria-label="Back"><i class="ic left"></i></button><button class="btn slim blue" id="fPlace"></button></div>
+      <div class="hr"><div class="score"><small>Score</small><b id="fScore">0</b></div><button class="rnd" id="fDoll" aria-label="Add a dummy"><i class="ic plus"></i></button><button class="rnd" id="fBin" aria-label="Remove things"><i class="ic bin"></i></button><button class="rnd" id="fClear" aria-label="Clear the stage"><i class="ic reset"></i></button><button class="rnd" data-act="mute" aria-label="Sound on or off"><i class="ic sound"></i></button></div>
+      <div id="fNote"></div>
+      <div class="tray"><div class="ttabs" id="fTabs"></div><div class="titems" id="fItems"></div></div>
+    </div>
+
+    <div class="wrap" id="pPause"><div class="panel bulbs"><h3>Paused</h3><p class="sub" id="pSub"></p><button class="btn big green" id="pResume"><i class="ic play"></i>Carry on</button><button class="btn yellow" data-act="restart"><i class="ic reset"></i>Restart</button><button class="btn blue" data-act="levels"><i class="ic grid"></i>All levels</button><div class="prow"><button class="rnd" data-act="mute" aria-label="Sound on or off"><i class="ic sound"></i></button><button class="rnd" data-act="settings" aria-label="Settings"><i class="ic gear"></i></button><button class="rnd" data-act="full" aria-label="Full screen"><i class="ic full"></i></button></div></div></div>
+    <div class="wrap" id="pSet"><div class="panel bulbs"><button class="x" aria-label="Close">&times;</button><h3>Settings</h3><label class="opt">Sound<input type="checkbox" data-set="sound"></label><label class="opt">Music<input type="checkbox" data-set="music"></label><label class="opt">Slow motion on big hits<input type="checkbox" data-set="slow"></label><label class="opt">Camera shake<input type="checkbox" data-set="shake"></label><label class="opt">Graphics<select data-set="light"><option value="auto">Auto</option><option value="full">Full</option><option value="light">Light (faster)</option></select></label><p class="keys"><kbd>Space</kbd> press the buttons <kbd>R</kbd> restart <kbd>P</kbd> pause <kbd>M</kbd> mute</p><div class="prow"><button class="btn slim blue" id="bCredits">Credits</button><button class="btn slim red" id="bReset"><i class="ic bin"></i>Reset progress</button></div></div></div>
+    <div class="wrap" id="pCred"><div class="panel bulbs"><button class="x" aria-label="Close">&times;</button><h3>Credits</h3><p class="help">Physics: planck.js (MIT licence).<br>Fonts: Bowlby One and Baloo 2 (SIL Open Font Licence).<br>Models: Kenney, KayKit (Kay Lousberg) and tehbucket, all CC0. Dummies and gadgets modelled for this game.<br>Sounds: rubberduck, Kenney and Freesound artists, all CC0.<br>Music: "Happy Clappy Loop", "Joyfully" and "Banana Track" from OpenGameArt, all CC0.</p></div></div>
+    <div class="wrap" id="pAsk"><div class="panel bulbs"><h3 id="askT"></h3><p class="help" id="askP"></p><div class="prow"><button class="btn slim blue" id="askNo">Cancel</button><button class="btn slim red" id="askYes">Yes</button></div></div></div>
+    <div class="wrap" id="pPick"><div class="panel wide bulbs"><button class="x" aria-label="Close">&times;</button><h3 id="pickT"></h3><div class="pick" id="pickG"></div></div></div>
+  </div>
+  <div id="toast"></div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

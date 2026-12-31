@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Sled Rush</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2338a0f0'/%3E%3Cpath d='M10 22h34M14 34h30M10 44h38c8 0 8-14 0-14' stroke='%23fff' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="game.js">
+</head>
+<body>
+<div id="app" data-screen="loading">
+  <canvas id="gl"></canvas>
+  <div id="split"></div>
+
+  <section id="loading"><div class="logo"></div><div class="bar"><i id="loadbar"></i></div><p id="loadtip"></p></section>
+
+  <section id="title" class="scr"><div class="logo big"></div><button class="slide" data-go="start"><span>Click to start!</span></button></section>
+
+  <section id="lobby" class="scr">
+    <div class="tl"><button class="rd" data-go="difficulty"><i class="ic bars"><b></b><b></b><b></b></i><em>Difficulty</em></button><button class="rd" data-go="twop"><i class="ic" id="twopic"></i><em id="twoplab">2 players</em></button></div>
+    <div class="tr"><div class="purse"><i class="gift"></i><span data-gifts></span></div><button class="rd sm" data-go="sound" aria-label="Sound"><i class="ic" data-ic="audioOn" id="sndic"></i></button><button class="rd sm" data-go="full" aria-label="Full screen"><i class="ic" data-ic="larger"></i></button></div>
+    <div class="names" id="names"><b class="p1">Player 1</b><b class="p2">Player 2</b></div>
+    <button class="slide go" data-go="slide"><span id="slidetext">Click here to slide!</span></button>
+    <div class="bl"><button class="sq" data-go="settings"><i class="ic" data-ic="gear"></i><em>Settings</em></button><button class="sq" data-go="goals"><i class="tro"></i><em>Goals</em><u id="badge"></u></button><button class="sq" data-go="guide"><i class="ic" data-ic="gamepad"></i><em>Controls</em></button></div>
+    <div class="br"><button class="sq" data-go="shop"><i class="ic" data-ic="cart"></i><em>Shop</em><u id="shopbadge"></u></button></div>
+  </section>
+
+  <section id="hud">
+    <div class="half" id="h0"><div class="purse"><i class="gift"></i><span class="g">0</span></div><div class="pts"><i class="star"></i><span>0</span></div><div class="pop"></div><div class="who p1">Player 1</div></div>
+    <div class="half" id="h1"><div class="purse"><i class="gift"></i><span class="g">0</span></div><div class="pts"><i class="star"></i><span>0</span></div><div class="pop"></div><div class="who p2">Player 2</div></div>
+    <div id="place"><span></span></div>
+    <button class="rd sm" id="pausebtn" data-go="pause" aria-label="Pause"><i class="ic" data-ic="pause"></i></button>
+    <div id="hint"></div>
+    <div class="pads" id="pads1"><button data-pad="0l" aria-label="Left"><i class="ic" data-ic="arrowLeft"></i></button><button data-pad="0r" aria-label="Right"><i class="ic" data-ic="arrowRight"></i></button><button data-pad="0j" class="jp" aria-label="Jump"><i class="ic" data-ic="arrowUp"></i><em>Jump</em></button></div>
+    <div class="pads two" id="pads2"><span><button data-pad="0l" aria-label="Player 1 left"><i class="ic" data-ic="arrowLeft"></i></button><button data-pad="0j" aria-label="Player 1 jump"><i class="ic" data-ic="arrowUp"></i></button><button data-pad="0r" aria-label="Player 1 right"><i class="ic" data-ic="arrowRight"></i></button></span><span><button data-pad="1l" aria-label="Player 2 left"><i class="ic" data-ic="arrowLeft"></i></button><button data-pad="1j" aria-label="Player 2 jump"><i class="ic" data-ic="arrowUp"></i></button><button data-pad="1r" aria-label="Player 2 right"><i class="ic" data-ic="arrowRight"></i></button></span></div>
+  </section>
+
+  <section id="guide" class="scr">
+    <div class="g1"><div class="keyrow"><p>Steer <b>left</b></p><span class="keys"><kbd><i class="ic" data-ic="arrowUp"></i></kbd><br><kbd><i class="ic" data-ic="arrowLeft"></i></kbd><kbd class="gap"></kbd><kbd><i class="ic" data-ic="arrowRight"></i></kbd></span><p>Steer <b>right</b></p></div><p class="top"><b>Up arrow</b> or <b>space</b> to jump</p></div>
+    <div class="g2"><div class="cols"><div><h3 class="p1">Player 1</h3><span class="keys"><kbd>W</kbd><br><kbd>A</kbd><kbd class="gap"></kbd><kbd>D</kbd></span></div><div><h3 class="p2">Player 2</h3><span class="keys"><kbd><i class="ic" data-ic="arrowUp"></i></kbd><br><kbd><i class="ic" data-ic="arrowLeft"></i></kbd><kbd class="gap"></kbd><kbd><i class="ic" data-ic="arrowRight"></i></kbd></span></div></div><p class="top">Left and right steer, up jumps</p></div>
+    <div class="g3"><p class="top">Hold <b>left</b> or <b>right</b> to steer<br>Tap <b>jump</b> or swipe up to jump</p></div>
+    <p class="warn"><i class="ic" data-ic="warning"></i>The sled keeps its heading: steer back to straighten up.<br>Jump over logs, fences and cracks in the ice!</p>
+    <button class="slide" data-go="guideok"><span>Click here to play!</span></button>
+  </section>
+
+  <section id="best" class="scr"><div class="nb">New best score!</div><div class="band"><b id="nbscore">0</b><small id="nbmode"></small></div><button class="slide" data-go="bestok"><span>Click to continue!</span></button></section>
+
+  <section id="results" class="scr"><div class="logo"></div><div class="band three"><div><b id="rs">0</b><small>Score</small></div><div><b id="rb">0</b><small>Best</small></div><div><b id="rg">+0</b><small>Gifts</small></div></div><p class="rmode" id="rmode"></p><button class="slide" data-go="restart"><span>Click to restart!</span></button>
+    <div class="tl"><button class="rd" data-go="difficulty"><i class="ic bars"><b></b><b></b><b></b></i><em>Difficulty</em></button></div><div class="bl"><button class="sq" data-go="lobby"><i class="ic" data-ic="home"></i><em>Lobby</em></button><button class="sq" data-go="goals"><i class="tro"></i><em>Goals</em><u id="badge2"></u></button></div><div class="br"><button class="sq" data-go="shop"><i class="ic" data-ic="cart"></i><em>Shop</em></button></div></section>
+
+  <section id="duel" class="scr"><div class="cards"><div class="card" id="c0"></div><div class="card" id="c1"></div></div><button class="slide" data-go="duelok"><span>Click to continue!</span></button></section>
+
+  <section id="shop" class="scr">
+    <div class="purse big"><i class="gift"></i><span data-gifts></span></div><h1 id="sname"></h1><p id="snote"></p><div class="ptabs" id="ptabs"><button data-pick="0" class="p1">Player 1</button><button data-pick="1" class="p2">Player 2</button></div>
+    <button class="sq arrow l" data-go="prev" aria-label="Previous sled"><i class="ic" data-ic="arrowLeft"></i></button><button class="sq arrow r" data-go="next" aria-label="Next sled"><i class="ic" data-ic="arrowRight"></i></button>
+    <div class="buy" id="buy"></div><div class="dots" id="dots"></div><div class="bl"><button class="sq" data-go="shopback"><i class="ic" data-ic="return"></i><em>Back</em></button></div>
+  </section>
+
+  <div id="fade"></div><div id="veil"></div>
+  <div class="modal" id="m-difficulty"><div class="board"><h2>Select difficulty</h2><button class="x" data-go="close" aria-label="Close"><i class="ic" data-ic="cross"></i></button><div class="modes" id="modes"></div><p class="foot" id="modefoot"></p></div></div>
+  <div class="modal" id="m-goals"><div class="board"><h2>Goals</h2><div class="purse"><i class="gift"></i><span data-gifts></span></div><button class="pill green all" id="claimall" data-go="claimall"></button><button class="x" data-go="close" aria-label="Close"><i class="ic" data-ic="cross"></i></button><div class="list" id="goals"></div></div></div>
+  <div class="modal" id="m-settings"><div class="board m"><h2>Settings</h2><button class="x" data-go="close" aria-label="Close"><i class="ic" data-ic="cross"></i></button><div class="rows"><label>Sound<button class="pill" data-set="sound"></button></label><label>Music<button class="pill" data-set="music"></button></label><label>Graphics<button class="pill" data-set="gfx"></button></label><label>Progress<button class="pill red" data-set="wipe">Reset</button></label></div></div></div>
+  <div class="modal" id="m-pause"><div class="board m"><h2>Paused</h2><div class="stack"><button class="pill green" data-go="resume">Keep riding</button><button class="pill blue" data-go="again">Start again</button><button class="pill grey" data-go="quit">Back to lobby</button><div class="two"><button class="rd sm" data-set="sound" aria-label="Sound"><i class="ic" data-ic="audioOn" data-st="sound"></i></button><button class="rd sm" data-set="music" aria-label="Music"><i class="ic" data-ic="musicOn" data-st="music"></i></button></div></div></div></div>
+  <div id="toast"></div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

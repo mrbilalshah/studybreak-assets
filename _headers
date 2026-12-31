@@ -7,3 +7,10 @@
   Cross-Origin-Embedder-Policy: require-corp
   Cross-Origin-Resource-Policy: same-origin
   Document-Isolation-Policy: isolate-and-require-corp
+
+# 3D models in our own games. Cloudflare only compresses certain file types, and
+# this one is on its list, so the models download at about half the size.
+/play/*.bin
+  Content-Type: application/x-protobuf
+/play/*.glb
+  Content-Type: application/x-protobuf
